@@ -1,0 +1,73 @@
+{
+ "id": "20261130-051-chintu-and-mithu-s-kitchen-h",
+ "topic": "The Kitchen Helper Song",
+ "format": "Habit/Chore Song",
+ "title_hi": "चिंटू और मिठू की किचन मस्ती!",
+ "title_en": "Chintu and Mithu's Kitchen Helper Song!",
+ "thumb_text_hi": "किचन में क्या?",
+ "thumb_text_en": "WHO IS COOKING?",
+ "description": "Watch Chintu and Mithu help in the kitchen with a fun and catchy song! A perfect habit rhyme for preschoolers to learn helping their parents. #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "Rangeela Rhymes",
+  "Kids Song",
+  "Chintu Mithu",
+  "Kitchen Song",
+  "Preschool Learning",
+  "Habit Rhymes",
+  "Hindi Kids Video",
+  "Cartoon for Kids",
+  "Baby Rhymes",
+  "Fun Learning"
+ ],
+ "learning": "Helping parents with small kitchen chores.",
+ "scenes": [
+  {
+   "text": "Arrey! Kitchen mein kaun chupa hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render of a cute orange baby elephant Chintu peeking curiously from behind a giant wooden kitchen cabinet, vertical 9:16, bright colors."
+  },
+  {
+   "text": "Chintu is washing the red shiny apple, scrub-a-dub!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Cute 3D baby elephant Chintu holding a red apple under a water tap, water droplets sparkling, high energy, kitchen background."
+  },
+  {
+   "text": "Mithu laaya chamach, ting ting ting!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Small green parrot Mithu with a red cap flying and holding a shiny silver spoon in his beak, kitchen counter setting."
+  },
+  {
+   "text": "Mix it up, stir it up, one two three!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu standing on a stool next to a mixing bowl, stirring with excitement, colorful kitchen items blurred in background."
+  },
+  {
+   "text": "Sajao plate ko, decoration time!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu placing berries on a plate with his trunk, Mithu watching excitedly, top down view of a colorful kitchen table."
+  },
+  {
+   "text": "Helping mom and dad is so much fun!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu smiling broadly, wearing tiny chef hats, standing proudly in front of a clean kitchen counter."
+  },
+  {
+   "text": "Yum yum, mazaa aa gaya!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Close up of Chintu and Mithu giggling with joy, vibrant colors, confetti flying in the air."
+  },
+  {
+   "text": "Ab tum batao, tumne kitchen mein kya kiya?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu looking directly at the camera with a playful wink, empty kitchen background, inviting the viewer to answer."
+  }
+ ]
+}

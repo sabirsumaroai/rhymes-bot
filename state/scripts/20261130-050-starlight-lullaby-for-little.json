@@ -1,0 +1,73 @@
+{
+ "id": "20261130-050-starlight-lullaby-for-little",
+ "topic": "Starlight Lullaby for Little Dreamers",
+ "format": "Lullaby",
+ "title_hi": "सितारों की लोरी: नन्हे सपने",
+ "title_en": "Starlight Lullaby for Little Dreamers",
+ "thumb_text_hi": "जादुई तारे!",
+ "thumb_text_en": "MAGIC STARS!",
+ "description": "Watch Chintu the elephant and Mithu the parrot sparkle in this magical starlight lullaby. Perfect for helping your little ones drift off to sleep peacefully.",
+ "tags": [
+  "KidsRhymes",
+  "Shorts",
+  "Lullaby",
+  "BedtimeStories",
+  "ChintuAndMithu",
+  "RangeelaRhymes",
+  "ToddlerSongs",
+  "CGIAnimation",
+  "Starlight",
+  "SleepyTime"
+ ],
+ "learning": "Encouraging calm bedtime routines through visual storytelling and rhythmic music.",
+ "scenes": [
+  {
+   "text": "Arrey! Dekho, raat ke sitare kahan chhup gaye?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Close-up 3D render of Chintu the orange baby elephant with big sparkly eyes, looking up at a dark blue night sky, magical glowing sparkles around him, vertical 9:16, bright colors."
+  },
+  {
+   "text": "Twinkle, twinkle, little stars, come dance with us!",
+   "lang": "en",
+   "chorus": true,
+   "image_prompt": "Chintu and Mithu the green parrot standing on a soft fluffy cloud, surrounded by golden glowing stars, high-energy joyful expressions, 3D cartoon style."
+  },
+  {
+   "text": "Mithu, jump, jump! Taare pakdo!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Mithu the green parrot with a red cap flying playfully, chasing a glowing star, vertical composition, vibrant night sky background."
+  },
+  {
+   "text": "Softly, softly, drift to sleep now.",
+   "lang": "en",
+   "chorus": true,
+   "image_prompt": "Chintu the elephant sitting comfortably on a giant crescent moon, yawning cutely with a cozy blue scarf, dreamy lighting, 3D CGI."
+  },
+  {
+   "text": "One, two, three! Magic sparkle, shine bright!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "A cluster of stars bursting into magical light, Chintu and Mithu cheering with hands up, vibrant cinematic lighting, kids animation style."
+  },
+  {
+   "text": "Sone ka samay, pyare sapno ka jahaan.",
+   "lang": "hi",
+   "chorus": true,
+   "image_prompt": "Chintu and Mithu cuddling together on a soft cloud, surrounded by sleepy crescent moons, warm and cozy aesthetic."
+  },
+  {
+   "text": "Goodnight, little friends, sleep tight!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Wide shot of the night sky with Chintu and Mithu waving goodbye, glowing stars forming a heart shape, adorable and magical."
+  },
+  {
+   "text": "Ruko! Kya tumne fir se woh chamakte sitare dekhe?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Extreme close-up of Chintu the elephant's face peeking from the corner of the screen, whispering secretively, bokeh star background."
+  }
+ ]
+}
