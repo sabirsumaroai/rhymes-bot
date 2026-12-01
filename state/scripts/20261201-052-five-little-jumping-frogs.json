@@ -1,0 +1,73 @@
+{
+ "id": "20261201-052-five-little-jumping-frogs",
+ "topic": "Five Little Jumping Frogs",
+ "format": "Counting Song",
+ "title_hi": "पांच प्यारे मेंढक!",
+ "title_en": "Five Little Jumping Frogs",
+ "thumb_text_hi": "जादुई मेंढक!",
+ "thumb_text_en": "MAGIC FROGS!",
+ "description": "Watch Chintu and Mithu count five little jumping frogs in this fun nursery rhyme. Join the hopping adventure for toddlers! #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "RangeelaRhymes",
+  "KidsSongs",
+  "NurseryRhymes",
+  "ToddlerLearning",
+  "JumpingFrogs",
+  "CountingSong",
+  "HindiKids",
+  "3DAnimation",
+  "ChintuAndMithu",
+  "FunnyFrogs"
+ ],
+ "learning": "Counting from 1 to 5 and identifying rhythmic patterns.",
+ "scenes": [
+  {
+   "text": "Arrey! Dekho, magic box se kaun bahar aaya?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Close up of a cute 3D orange baby elephant Chintu with a blue scarf looking curiously at a glowing colorful magic box, vibrant colors, vertical 9:16."
+  },
+  {
+   "text": "One little frog jumps, jump jump jump!",
+   "lang": "en",
+   "chorus": true,
+   "image_prompt": "A tiny cute green frog with big eyes jumping in the air, bright sunny meadow background, 3D CGI style."
+  },
+  {
+   "text": "Do mehandak koodte, tap tap tap!",
+   "lang": "hi",
+   "chorus": true,
+   "image_prompt": "Two cute green frogs dancing on a lily pad, Mithu the parrot cheering in the background, 3D render."
+  },
+  {
+   "text": "Three happy frogs go hop hop hop!",
+   "lang": "en",
+   "chorus": true,
+   "image_prompt": "Three colorful frogs hopping in a line, Chintu elephant laughing and clapping, soft garden lighting."
+  },
+  {
+   "text": "Chaar pyare meinadak, boing boing boing!",
+   "lang": "hi",
+   "chorus": true,
+   "image_prompt": "Four frogs jumping in a circle, motion blur on their legs, high energy toddler animation style."
+  },
+  {
+   "text": "Five little frogs, pop pop pop!",
+   "lang": "en",
+   "chorus": true,
+   "image_prompt": "Five frogs popping out from colorful flowers, happy expressive faces, vibrant 3D aesthetic."
+  },
+  {
+   "text": "Wow! Sab saath mein nacho, haha!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu dancing joyfully with five green frogs in a meadow, celebration pose, confetti in air."
+  },
+  {
+   "text": "Ruko! Magic box me phir se dekho...",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "The magic box glowing again as the characters look back inside, seamless transition setup, bokeh effect."
+  }
+ ]
+}
