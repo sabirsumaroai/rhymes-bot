@@ -1,0 +1,73 @@
+{
+ "id": "20261203-053-chintu-and-mithu-raincoat-ad",
+ "topic": "Raincoat and Boots Adventure",
+ "format": "Story/Action Song",
+ "title_hi": "चिन्नू और मिठू की बारिश वाली मस्ती",
+ "title_en": "Chintu and Mithu Raincoat Adventure",
+ "thumb_text_hi": "जादुई रेनकोट!",
+ "thumb_text_en": "MAGIC RAINCOAT!",
+ "description": "Chintu the elephant and Mithu the parrot find a magical raincoat in this fun kids adventure. Join their rainy day splash time fun! #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "RangeelaRhymes",
+  "KidsShorts",
+  "BabyRhymes",
+  "HindiRhymes",
+  "ChintuAndMithu",
+  "RainyDayFun",
+  "PreschoolAnimation",
+  "ToddlerSongs",
+  "3DAnimation",
+  "CuteCartoons"
+ ],
+ "learning": "Teaching children about rain gear and the joy of playing safely during rainy weather.",
+ "scenes": [
+  {
+   "text": "Arrey! Magic box mein kya chhupa hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Close up of a colorful mysterious floating gift box in a bright green park, 3D render, vibrant lighting, vertical 9:16."
+  },
+  {
+   "text": "Look! Chintu opens the magic lid!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Chintu the round orange baby elephant with a blue scarf standing in front of the box, wide eyes, excitement, 3D cartoon style."
+  },
+  {
+   "text": "Ek pyara raincoat! Peheno jhatpat!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu happily holding up a small yellow raincoat, forest background, sunny day turning into light drizzle, 3D style."
+  },
+  {
+   "text": "Mithu brings red boots! Tap tap tap!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Mithu the green parrot with a red cap flying down with tiny red rain boots in his beak, 3D animation."
+  },
+  {
+   "text": "Rain falls down! Splash splash splash!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu wearing raincoat and boots, jumping into a small crystal clear puddle, water droplets splashing, 3D CGI."
+  },
+  {
+   "text": "Boing boing hop! Chintu is dancing!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Chintu jumping joyfully in rain, Mithu cheering on his shoulder, rainbow in the sky, bright colors, 3D render."
+  },
+  {
+   "text": "Hahaha! Rainy day is so much fun!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Close up of Chintu and Mithu laughing together, happy expressions, soft cinematic lighting, 3D style."
+  },
+  {
+   "text": "Ruko! Magic box mein phir se dekho...",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "The magic box glowing softly on the grass, inviting the viewer to look inside again, centered frame, 3D."
+  }
+ ]
+}

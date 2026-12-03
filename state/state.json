@@ -51,7 +51,8 @@
   "Learn Hand Washing with Chintu & Mithu",
   "Starlight Lullaby for Little Dreamers",
   "Chintu and Mithu's Kitchen Helper Song!",
-  "Five Little Jumping Frogs"
+  "Five Little Jumping Frogs",
+  "Chintu and Mithu Raincoat Adventure"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -105,13 +106,10 @@
   "Wash Your Hands, Save the Earth!",
   "Starlight Lullaby for Little Dreamers",
   "The Kitchen Helper Song",
-  "Five Little Jumping Frogs"
+  "Five Little Jumping Frogs",
+  "Raincoat and Boots Adventure"
  ],
  "ideas": [
-  {
-   "topic": "Raincoat and Boots Adventure",
-   "format": "Story/Action Song"
-  },
   {
    "topic": "The Shapes of My Toys",
    "format": "Colors/Shapes Discovery"
@@ -130,8 +128,8 @@
   }
  ],
  "missed": 0,
- "runs": 51,
- "last_run": "2026-12-01T19:44:11+00:00",
+ "runs": 52,
+ "last_run": "2026-12-03T00:51:07+00:00",
  "voiced": [],
- "counter": 52
+ "counter": 53
 }
