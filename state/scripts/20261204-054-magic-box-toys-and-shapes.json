@@ -1,0 +1,73 @@
+{
+ "id": "20261204-054-magic-box-toys-and-shapes",
+ "topic": "The Shapes of My Toys",
+ "format": "Colors/Shapes Discovery",
+ "title_hi": "जादुई डिब्बा: खिलौनों की आकृतियाँ!",
+ "title_en": "Magic Box: Toys and Shapes!",
+ "thumb_text_hi": "क्या है अंदर?",
+ "thumb_text_en": "WHAT IS INSIDE?",
+ "description": "Join Chintu and Mithu as they discover amazing shapes in their magic toy box. Perfect fun and learning for toddlers and preschoolers! #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "Kids Learning",
+  "Shapes for Toddlers",
+  "Rangeela Rhymes",
+  "Chintu Elephant",
+  "Mithu Parrot",
+  "Preschool Fun",
+  "Educational Shorts",
+  "Hindi Kids Video",
+  "Toys Discovery",
+  "Animated Rhymes"
+ ],
+ "learning": "Shapes (Circle, Square, Triangle) and basic counting in Hindi and English.",
+ "scenes": [
+  {
+   "text": "Arrey! Magic box ke andar kya chhupa hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 CGI shot of a cute orange baby elephant Chintu and green parrot Mithu looking surprised at a glowing colorful wooden toy box, vibrant garden background."
+  },
+  {
+   "text": "Dekho! Yeh hai ek gol, round ball!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Close up of Chintu the elephant holding a bright red round ball, big sparkly eyes, 3D high quality render."
+  },
+  {
+   "text": "Boing, boing, hop, hop, circle is fun!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Mithu the parrot jumping on the round red ball, blue sky background, joyful atmosphere, 3D style."
+  },
+  {
+   "text": "Ab nikalo square wala block, one, two, three!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu pulling a bright blue square cube out of the magic box, wooden textures, soft warm lighting."
+  },
+  {
+   "text": "Tap, tap, tap, square box is so strong!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Mithu tapping on the blue square cube with his wing, smiling, highly detailed 3D cartoon style."
+  },
+  {
+   "text": "Wow! Yeh hai ek triangle toy, look at the edges!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu showing a yellow triangle shape, looking amazed, sparkles around the toy, bright colors."
+  },
+  {
+   "text": "Haha! Shapes hain kitne pyaare, clap for us!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu dancing together, confetti falling, laughing, happy kids TV style."
+  },
+  {
+   "text": "Ruko! Magic box mein phir se dekho...",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "The magic box closing slightly, Chintu and Mithu peering back into the box with curious expressions, inviting loop."
+  }
+ ]
+}

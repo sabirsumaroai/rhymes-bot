@@ -52,7 +52,8 @@
   "Starlight Lullaby for Little Dreamers",
   "Chintu and Mithu's Kitchen Helper Song!",
   "Five Little Jumping Frogs",
-  "Chintu and Mithu Raincoat Adventure"
+  "Chintu and Mithu Raincoat Adventure",
+  "Magic Box: Toys and Shapes!"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -107,13 +108,10 @@
   "Starlight Lullaby for Little Dreamers",
   "The Kitchen Helper Song",
   "Five Little Jumping Frogs",
-  "Raincoat and Boots Adventure"
+  "Raincoat and Boots Adventure",
+  "The Shapes of My Toys"
  ],
  "ideas": [
-  {
-   "topic": "The Shapes of My Toys",
-   "format": "Colors/Shapes Discovery"
-  },
   {
    "topic": "Animal Yoga Stretch",
    "format": "Animal/Action Song"
@@ -128,8 +126,8 @@
   }
  ],
  "missed": 0,
- "runs": 52,
- "last_run": "2026-12-03T00:51:07+00:00",
+ "runs": 53,
+ "last_run": "2026-12-04T03:27:53+00:00",
  "voiced": [],
- "counter": 53
+ "counter": 54
 }
