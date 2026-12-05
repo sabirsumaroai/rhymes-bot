@@ -1,0 +1,73 @@
+{
+ "id": "20261205-055-chintu-and-mithu-yoga-dance",
+ "topic": "Animal Yoga Stretch",
+ "format": "Animal/Action Song",
+ "title_hi": "चिंटू और मिठू का योगा डांस",
+ "title_en": "Chintu and Mithu Yoga Dance",
+ "thumb_text_hi": "जादुई योगा!",
+ "thumb_text_en": "MAGIC YOGA!",
+ "description": "Join Chintu and Mithu for a super fun animal yoga stretch session for toddlers! Let's wiggle, giggle, and stretch together with Rangeela Rhymes. #Shorts #KidsRhymes #Cartoon #YogaForKids #ChintuMithu",
+ "tags": [
+  "KidsRhymes",
+  "RangeelaRhymes",
+  "YogaForKids",
+  "ToddlerActivities",
+  "AnimalYoga",
+  "ChintuAndMithu",
+  "3DAnimation",
+  "NurseryRhymes",
+  "KidsExercise",
+  "FunLearning"
+ ],
+ "learning": "Teaches toddlers basic body coordination and animal recognition through fun yoga poses.",
+ "scenes": [
+  {
+   "text": "Arrey! Chintu aur Mithu aaj kya kar rahe hain?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render, vertical 9:16, close up of Chintu the orange baby elephant and Mithu the green parrot standing in a bright jungle garden, looking surprised at the camera, highly expressive, colorful."
+  },
+  {
+   "text": "Stretch your arms up high like a tall tree, woooo!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "3D render, vertical 9:16, Chintu reaching his trunk up high, Mithu stretching wings up, blue sky background, joyful faces, bright sunlight."
+  },
+  {
+   "text": "Ab Chintu jaise ban jao, pair phelakar bend ho jao!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render, vertical 9:16, Chintu doing a funny forward bend, Mithu copying him, grassy field, happy toddler yoga pose."
+  },
+  {
+   "text": "Hop like a frog, boing boing, let's go!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "3D render, vertical 9:16, Mithu the parrot mid-air hopping, Chintu jumping with all four feet off the ground, motion blur, energetic."
+  },
+  {
+   "text": "Ek, do, teen! Twist your body round and round!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render, vertical 9:16, Chintu and Mithu twisting their bodies to the side, spinning motion, colorful flowers, vibrant lighting."
+  },
+  {
+   "text": "Wiggle your ears and shake your tail, big giggle!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "3D render, vertical 9:16, Chintu shaking his ears and tail, Mithu fluttering wings, both characters laughing with open mouths, high energy."
+  },
+  {
+   "text": "Hamne kiya yoga, kitna maza aaya re!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render, vertical 9:16, Chintu and Mithu hugging each other in triumph, confetti falling, bright rainbow in the background, ecstatic expressions."
+  },
+  {
+   "text": "Ruko! Yoga phir se shuru karna hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render, vertical 9:16, Chintu looking directly into the camera lens with a curious wink, Mithu pointing at the viewer, clean composition."
+  }
+ ]
+}
