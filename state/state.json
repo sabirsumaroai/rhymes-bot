@@ -54,7 +54,8 @@
   "Five Little Jumping Frogs",
   "Chintu and Mithu Raincoat Adventure",
   "Magic Box: Toys and Shapes!",
-  "Chintu and Mithu Yoga Dance"
+  "Chintu and Mithu Yoga Dance",
+  "The Night Sky Blanket!"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -111,21 +112,18 @@
   "Five Little Jumping Frogs",
   "Raincoat and Boots Adventure",
   "The Shapes of My Toys",
-  "Animal Yoga Stretch"
+  "Animal Yoga Stretch",
+  "The Night Sky Blanket"
  ],
  "ideas": [
-  {
-   "topic": "The Night Sky Blanket",
-   "format": "Lullaby"
-  },
   {
    "topic": "Mithu's Garden Vegetable Race",
    "format": "Story/Educational"
   }
  ],
  "missed": 0,
- "runs": 54,
- "last_run": "2026-12-05T11:01:31+00:00",
+ "runs": 55,
+ "last_run": "2026-12-06T10:43:17+00:00",
  "voiced": [],
- "counter": 55
+ "counter": 56
 }
