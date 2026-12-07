@@ -1,0 +1,73 @@
+{
+ "id": "20261207-057-mithu-and-chintu-s-vegetable",
+ "topic": "Mithu's Garden Vegetable Race",
+ "format": "Story/Educational",
+ "title_hi": "मिठू और चिंटू की सब्जी रेस!",
+ "title_en": "Mithu and Chintu's Vegetable Race!",
+ "thumb_text_hi": "सब्जी रेस!",
+ "thumb_text_en": "VEGGIE RACE!",
+ "description": "Watch Chintu the Elephant and Mithu the Parrot in a fun vegetable garden race! Perfect for toddlers learning about veggies and speed. #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "KidsRhymes",
+  "Toddlers",
+  "VegetableRace",
+  "ChintuAndMithu",
+  "RangeelaRhymes",
+  "PreschoolLearning",
+  "3DAnimation",
+  "HindiRhymes",
+  "KidsFun",
+  "EducationalShorts"
+ ],
+ "learning": "Teaching children about different vegetables and the spirit of friendly competition.",
+ "scenes": [
+  {
+   "text": "Arrey! Garden mein race kaun jeetega?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D CGI, Chintu the baby orange elephant and Mithu the green parrot standing at a garden starting line, eager expressions, bright sunny garden background, vibrant colors."
+  },
+  {
+   "text": "Mithu parrot, fly fly high!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D CGI, Mithu the parrot flapping wings excitedly, green tomato plants in the background, motion blur effect."
+  },
+  {
+   "text": "Chintu haathi, run run run!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D CGI, Chintu the elephant running happily on a garden path, big sparkly eyes, dust cloud puffing behind his feet."
+  },
+  {
+   "text": "Wow! Red tomato jump, boing boing!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D CGI, a cute anthropomorphic red tomato bouncing over a hurdle, Chintu looking amazed."
+  },
+  {
+   "text": "Dekho! Long green cucumber, slide slide!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D CGI, a happy cucumber sliding down a leaf ramp, Mithu cheering in the air."
+  },
+  {
+   "text": "Tap tap tap, vegetables dance!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D CGI, a group of happy animated carrots and broccoli dancing in the garden, colorful and joyful."
+  },
+  {
+   "text": "Haha! Sab saath mein jeet gaye!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D CGI, Chintu and Mithu hugging each other in the garden, all vegetables cheering, celebration atmosphere."
+  },
+  {
+   "text": "Ruko! Agli race mein kaun khelega?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D CGI, Chintu and Mithu looking directly into the camera lens with curious smiles, blurry garden background, perfect loop transition."
+  }
+ ]
+}
