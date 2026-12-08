@@ -56,7 +56,8 @@
   "Magic Box: Toys and Shapes!",
   "Chintu and Mithu Yoga Dance",
   "The Night Sky Blanket!",
-  "Mithu and Chintu's Vegetable Race!"
+  "Mithu and Chintu's Vegetable Race!",
+  "Chintu's Magical Potty Training"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -115,13 +116,10 @@
   "The Shapes of My Toys",
   "Animal Yoga Stretch",
   "The Night Sky Blanket",
-  "Mithu's Garden Vegetable Race"
+  "Mithu's Garden Vegetable Race",
+  "Chintu's Magical Potty Training Song"
  ],
  "ideas": [
-  {
-   "topic": "Chintu's Magical Potty Training Song",
-   "format": "Habit/Routine"
-  },
   {
    "topic": "The Color-Changing Chameleon",
    "format": "Colors/Story"
@@ -148,8 +146,8 @@
   }
  ],
  "missed": 0,
- "runs": 56,
- "last_run": "2026-12-07T11:55:17+00:00",
+ "runs": 57,
+ "last_run": "2026-12-08T13:39:05+00:00",
  "voiced": [],
- "counter": 57
+ "counter": 58
 }

@@ -1,0 +1,73 @@
+{
+ "id": "20261208-058-chintu-s-magical-potty-train",
+ "topic": "Chintu's Magical Potty Training Song",
+ "format": "Habit/Routine",
+ "title_hi": "चिंटू की जादुई पॉटी ट्रेनिंग",
+ "title_en": "Chintu's Magical Potty Training",
+ "thumb_text_hi": "जादुई पॉटी!",
+ "thumb_text_en": "MAGIC POTTY!",
+ "description": "Watch Chintu the elephant learn his potty routine with his friend Mithu in this fun song! Perfect for toddlers learning healthy habits. #Shorts #KidsRhymes #PottyTraining #Cartoon",
+ "tags": [
+  "PottyTraining",
+  "KidsSongs",
+  "RangeelaRhymes",
+  "ToddlerHabits",
+  "ChintuAndMithu",
+  "CartoonForKids",
+  "PottySong",
+  "HindiKidsRhymes",
+  "PreschoolLearning",
+  "FunnyElephant"
+ ],
+ "learning": "Potty training routine",
+ "scenes": [
+  {
+   "text": "Arrey! Chintu ki magic potty me kya hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Close up, 3D render of Chintu the round orange baby elephant looking surprised at a shiny, colorful potty seat, bright studio lighting, soft textures, 9:16 vertical."
+  },
+  {
+   "text": "Mithu says, hop hop to the potty seat!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Mithu the tiny green parrot with a red cap flying excitedly above Chintu, showing the way to the potty, vibrant nursery colors, 9:16 vertical."
+  },
+  {
+   "text": "Chintu sits, one two three, flush it fast with glee!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu sitting on the potty seat smiling wide, water swirling motion effect, playful 3D environment, 9:16 vertical."
+  },
+  {
+   "text": "Tap tap tap, wash your hands like this!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Chintu washing his trunk in a colorful sink, soap bubbles everywhere, bright happy atmosphere, 9:16 vertical."
+  },
+  {
+   "text": "Ab Chintu hai khush, sab ho gaya clean!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu looking proud and clean with his blue scarf neatly tied, sparkles around him, cheerful expression, 9:16 vertical."
+  },
+  {
+   "text": "Big jump, boing boing, dance for the prize!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu doing a happy dance together, confetti falling, high energy celebration, 9:16 vertical."
+  },
+  {
+   "text": "Well done Chintu! Super clean baby!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Mithu giving a high-five to Chintu's trunk, both laughing joyfully, vibrant 3D animation style, 9:16 vertical."
+  },
+  {
+   "text": "Ruko! Phir se seekhna hai? Magic box dekho!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu pointing back toward the magic potty box with a curious look, inviting the audience to watch again, 9:16 vertical."
+  }
+ ]
+}
