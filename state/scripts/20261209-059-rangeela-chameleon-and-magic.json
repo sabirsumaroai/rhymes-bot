@@ -1,0 +1,73 @@
+{
+ "id": "20261209-059-rangeela-chameleon-and-magic",
+ "topic": "The Color-Changing Chameleon",
+ "format": "Colors/Story",
+ "title_hi": "रंगीला गिरगिट और जादुई रंग",
+ "title_en": "Rangeela Chameleon and Magic Colors",
+ "thumb_text_hi": "ये क्या है?",
+ "thumb_text_en": "What is it?",
+ "description": "Join Chintu and Mithu as they discover a magical color-changing chameleon in the jungle! A fun and colorful learning adventure for toddlers. #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "Rangeela Rhymes",
+  "Kids Learning",
+  "Toddler Cartoon",
+  "Colors for Kids",
+  "Chameleon",
+  "Nursery Rhymes",
+  "Hindi Rhymes",
+  "Preschool Education",
+  "Chintu and Mithu",
+  "Viral Kids Video"
+ ],
+ "learning": "Teaching colors to children through a fun, interactive chameleon story.",
+ "scenes": [
+  {
+   "text": "Arrey! Dekho, patton ke peeche ye kaun hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 CGI render, Chintu the orange baby elephant and Mithu the green parrot pointing at a mysterious rustling bush, surprised expressions, vibrant jungle background, high detail."
+  },
+  {
+   "text": "Look! It is a magical, color-changing chameleon!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 CGI render, a tiny cute chameleon sitting on a branch, glowing with magical sparkles, Chintu and Mithu watching in awe, bright sunlight."
+  },
+  {
+   "text": "Chameleon turns RED! Lal, lal, lal!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 CGI render, the chameleon has turned bright red, sitting on a red flower, Mithu flapping wings excitedly, cheerful atmosphere."
+  },
+  {
+   "text": "Wow! Ab dekho, ye ban gaya hai NEELA, Blue!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 CGI render, the chameleon is now bright blue, sitting on a blue berry, Chintu clapping his trunk, vibrant 3D style."
+  },
+  {
+   "text": "Tap, tap, tap! Let's find more colors!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 CGI render, Chintu tapping his trunk on a tree log, Mithu flying in circles, magical energy trail in the air."
+  },
+  {
+   "text": "Ab ye hai PEELA, Yellow! Magic ho gaya!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 CGI render, the chameleon turning bright yellow, sitting on a yellow leaf, sparkles everywhere, high energy."
+  },
+  {
+   "text": "Hahaha! Kitna mazedaar hai ye dost!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 CGI render, Chintu and Mithu hugging the tiny chameleon, all three looking happy and laughing, soft jungle light."
+  },
+  {
+   "text": "Ruko! Magic box me phir se dekho...",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 CGI render, the chameleon winks at the camera, Chintu and Mithu peeking into a mysterious hollow tree trunk, curiosity hook."
+  }
+ ]
+}

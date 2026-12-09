@@ -57,7 +57,8 @@
   "Chintu and Mithu Yoga Dance",
   "The Night Sky Blanket!",
   "Mithu and Chintu's Vegetable Race!",
-  "Chintu's Magical Potty Training"
+  "Chintu's Magical Potty Training",
+  "Rangeela Chameleon and Magic Colors"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -117,13 +118,10 @@
   "Animal Yoga Stretch",
   "The Night Sky Blanket",
   "Mithu's Garden Vegetable Race",
-  "Chintu's Magical Potty Training Song"
+  "Chintu's Magical Potty Training Song",
+  "The Color-Changing Chameleon"
  ],
  "ideas": [
-  {
-   "topic": "The Color-Changing Chameleon",
-   "format": "Colors/Story"
-  },
   {
    "topic": "Counting 1-10 with Dancing Veggies",
    "format": "Counting/Action"
@@ -146,8 +144,8 @@
   }
  ],
  "missed": 0,
- "runs": 57,
- "last_run": "2026-12-08T13:39:05+00:00",
+ "runs": 58,
+ "last_run": "2026-12-09T15:16:21+00:00",
  "voiced": [],
- "counter": 58
+ "counter": 59
 }
