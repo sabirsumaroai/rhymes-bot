@@ -1,0 +1,73 @@
+{
+ "id": "20261211-061-jungle-train-animal-sounds",
+ "topic": "Jungle Train Animal Sounds",
+ "format": "Animals/Sounds",
+ "title_hi": "जंगल ट्रेन और मज़ा!",
+ "title_en": "Jungle Train Animal Sounds!",
+ "thumb_text_hi": "जादुई ट्रेन!",
+ "thumb_text_en": "MAGIC TRAIN!",
+ "description": "Join Chintu the elephant and Mithu the parrot on a musical jungle train ride. Learn animal sounds with our fun 3D animation for toddlers. #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "KidsSongs",
+  "NurseryRhymes",
+  "ToddlerLearning",
+  "AnimalSounds",
+  "JungleTrain",
+  "RangeelaRhymes",
+  "3DAnimation",
+  "HindiRhymes",
+  "Preschool",
+  "FunLearning"
+ ],
+ "learning": "Animal identification and sound recognition for ages 2-5.",
+ "scenes": [
+  {
+   "text": "Arrey! Jungle train mein kaun baitha hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D cute orange baby elephant Chintu and green parrot Mithu peeking out of a colorful jungle steam train window, vibrant tropical forest background, 9:16 vertical."
+  },
+  {
+   "text": "Look! The Lion is roaring, Roar, roar, roar!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Friendly 3D cartoon lion inside a train carriage wearing a conductor hat, wide happy smile, lush green trees passing by."
+  },
+  {
+   "text": "Chintu kehta hai, Monkey bole, Ooh ooh ah ah!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Cute 3D cartoon monkey hanging from the train roof, holding a banana, vibrant colors, expressive eyes."
+  },
+  {
+   "text": "Tap tap tap, the Duck goes Quack, quack, quack!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "3D cartoon duck walking on the train platform with a yellow backpack, splash of water nearby, bright cheerful lighting."
+  },
+  {
+   "text": "Dekho Mithu! Elephant ki trunk, Poot, poot, poot!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Close up of Chintu the orange elephant trumpeting, air bubbles coming out of his trunk, high energy animation."
+  },
+  {
+   "text": "Jump jump jump, everyone dance, Woohoo!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu dancing together on top of the train roof, confetti flying, sunset background, high-energy mood."
+  },
+  {
+   "text": "Sare dost kitne khush hain, Haha, yay!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Wide shot of all animals laughing and celebrating in front of the jungle train, very bright and cheerful 3D style."
+  },
+  {
+   "text": "Ruko! Jungle train mein aur kaun hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu looking directly at the camera with a curious expression, pointer finger on chin, train blurry in background for seamless loop."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "20261211-060-rangeela-counting-dancing-ve",
+ "topic": "Counting 1-10 with Dancing Veggies",
+ "format": "Counting/Action",
+ "title_hi": "रंगीला गिनती: नाचती सब्जियाँ",
+ "title_en": "Rangeela Counting: Dancing Veggies",
+ "thumb_text_hi": "जादुई डिब्बा!",
+ "thumb_text_en": "MAGIC BOX!",
+ "description": "Join Chintu and Mithu for a super fun counting adventure with dancing vegetables! Perfect for toddlers learning numbers 1 to 10 in a playful way. #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "KidsCounting",
+  "LearningNumbers",
+  "PreschoolLearning",
+  "RangeelaRhymes",
+  "DancingVeggies",
+  "ToddlerShorts",
+  "CuteAnimation",
+  "HindiForKids",
+  "FunLearning",
+  "CartoonShorts"
+ ],
+ "learning": "Counting 1-10",
+ "scenes": [
+  {
+   "text": "Arrey! Magic box mein kya chhupa hai?!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render, vertical 9:16, a colorful magic box sitting in a sunny garden, Chintu the orange baby elephant and Mithu the green parrot peeking at it with curiosity, high resolution, vibrant colors."
+  },
+  {
+   "text": "Ek, do, teen! One, two, three, dance!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render, 9:16, one dancing carrot, two dancing tomatoes, three dancing potatoes jumping rhythmically, Chintu clapping hands, bright sunlight, cute cartoon style."
+  },
+  {
+   "text": "Char, paanch, chhe! Four, five, six, hop!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render, 9:16, four broccoli florets, five corn cobs, six peas jumping, Mithu flying above them, cheerful forest background, high energy."
+  },
+  {
+   "text": "Saat, aath, nau! Seven, eight, nine, twist!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render, 9:16, seven radishes, eight onions, nine eggplants doing a wiggle dance together, Chintu and Mithu laughing and spinning, garden meadow."
+  },
+  {
+   "text": "Das! Ten! Big veggie jump!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render, 9:16, all ten different vegetables jumping into the air together forming a circle, Chintu and Mithu looking up at the sky, magical sparkles in the air."
+  },
+  {
+   "text": "Sab milke karo dance! Dance with friends!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render, 9:16, Chintu elephant and Mithu parrot dancing joyfully with the whole veggie group, confetti in the air, ecstatic expressions, bright summer day."
+  },
+  {
+   "text": "Wah! Kitna maza aaya! So much fun!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render, 9:16, Chintu and Mithu hugging, veggies cheering in the background, close up on their happy faces, vibrant celebratory atmosphere."
+  },
+  {
+   "text": "Ruko! Magic box mein phir se dekho...",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render, 9:16, the magic box closes slowly with a glowing trail, Chintu and Mithu pointing at it with wide eyes, seamless transition to starting scene."
+  }
+ ]
+}

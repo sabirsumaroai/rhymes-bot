@@ -58,7 +58,9 @@
   "The Night Sky Blanket!",
   "Mithu and Chintu's Vegetable Race!",
   "Chintu's Magical Potty Training",
-  "Rangeela Chameleon and Magic Colors"
+  "Rangeela Chameleon and Magic Colors",
+  "Rangeela Counting: Dancing Veggies",
+  "Jungle Train Animal Sounds!"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -119,17 +121,11 @@
   "The Night Sky Blanket",
   "Mithu's Garden Vegetable Race",
   "Chintu's Magical Potty Training Song",
-  "The Color-Changing Chameleon"
+  "The Color-Changing Chameleon",
+  "Counting 1-10 with Dancing Veggies",
+  "Jungle Train Animal Sounds"
  ],
  "ideas": [
-  {
-   "topic": "Counting 1-10 with Dancing Veggies",
-   "format": "Counting/Action"
-  },
-  {
-   "topic": "Jungle Train Animal Sounds",
-   "format": "Animals/Sounds"
-  },
   {
    "topic": "The Sleepy Star’s Lullaby",
    "format": "Lullaby"
@@ -143,9 +139,9 @@
    "format": "Counting/Vehicle"
   }
  ],
- "missed": 1,
- "runs": 59,
- "last_run": "2026-12-10T17:08:20+00:00",
+ "missed": 0,
+ "runs": 60,
+ "last_run": "2026-12-11T18:33:32+00:00",
  "voiced": [],
- "counter": 59
+ "counter": 61
 }
