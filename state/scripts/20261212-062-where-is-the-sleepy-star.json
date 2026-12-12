@@ -1,0 +1,73 @@
+{
+ "id": "20261212-062-where-is-the-sleepy-star",
+ "topic": "The Sleepy Star’s Lullaby",
+ "format": "Lullaby",
+ "title_hi": "नींद का तारा कहाँ है?",
+ "title_en": "Where is the Sleepy Star?",
+ "thumb_text_hi": "सोया हुआ तारा!",
+ "thumb_text_en": "SLEEPY STAR!",
+ "description": "Join Chintu and Mithu in this magical bedtime lullaby adventure. Help them find the sleepy star to tuck the world in tonight! #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "KidsRhymes",
+  "Lullaby",
+  "SleepyStar",
+  "ChintuAndMithu",
+  "BedtimeStories",
+  "ToddlerSongs",
+  "HindiKids",
+  "CuteAnimation",
+  "BedtimeLullaby",
+  "NurseryRhymes"
+ ],
+ "learning": "The concept of nighttime, peaceful sleep, and star identification.",
+ "scenes": [
+  {
+   "text": "अरे! ये चमकता सितारा कहाँ छुप गया?!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render, Chintu the orange elephant looking under a giant fluffy cloud with big curious eyes, starry night background, vertical 9:16."
+  },
+  {
+   "text": "Look! Mithu is peeking under the moon!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "3D render, Mithu the green parrot in a red cap lifting the edge of a crescent moon, night sky background, vertical 9:16."
+  },
+  {
+   "text": "टिम-टिम, टिम-टिम, सितारा कहाँ है?",
+   "lang": "hi",
+   "chorus": true,
+   "image_prompt": "3D render, Chintu and Mithu dancing and looking around at different twinkling stars in the sky, vertical 9:16."
+  },
+  {
+   "text": "Shh! Let's whisper, one, two, three!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "3D render, Chintu holding a finger to his lips, Mithu sitting on Chintu's head, high quality CGI, vertical 9:16."
+  },
+  {
+   "text": "वाह! यहाँ तो प्यारी नींद का तारा है!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render, a glowing cute sleepy star with a nightcap found behind a soft blue cloud, Chintu smiling, vertical 9:16."
+  },
+  {
+   "text": "Softly now, sleep tight, goodnight!",
+   "lang": "en",
+   "chorus": true,
+   "image_prompt": "3D render, Chintu and Mithu cuddling under a blanket, the star glowing above them, peaceful atmosphere, vertical 9:16."
+  },
+  {
+   "text": "Haha! Everyone is sleeping so soundly!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "3D render, close up on Chintu and Mithu laughing softly, sparkles everywhere, vertical 9:16."
+  },
+  {
+   "text": "रुको! सितारा फिर से कहाँ छुप गया?!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render, Chintu and Mithu look surprised as the star glows and zips away into the distance, loop-ready, vertical 9:16."
+  }
+ ]
+}

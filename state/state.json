@@ -60,7 +60,8 @@
   "Chintu's Magical Potty Training",
   "Rangeela Chameleon and Magic Colors",
   "Rangeela Counting: Dancing Veggies",
-  "Jungle Train Animal Sounds!"
+  "Jungle Train Animal Sounds!",
+  "Where is the Sleepy Star?"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -123,13 +124,10 @@
   "Chintu's Magical Potty Training Song",
   "The Color-Changing Chameleon",
   "Counting 1-10 with Dancing Veggies",
-  "Jungle Train Animal Sounds"
+  "Jungle Train Animal Sounds",
+  "The Sleepy Star’s Lullaby"
  ],
  "ideas": [
-  {
-   "topic": "The Sleepy Star’s Lullaby",
-   "format": "Lullaby"
-  },
   {
    "topic": "Chintu and Mithu's Cleanup Race",
    "format": "Habit/Action"
@@ -140,8 +138,8 @@
   }
  ],
  "missed": 0,
- "runs": 60,
- "last_run": "2026-12-11T18:33:32+00:00",
+ "runs": 61,
+ "last_run": "2026-12-12T17:09:53+00:00",
  "voiced": [],
- "counter": 61
+ "counter": 62
 }
