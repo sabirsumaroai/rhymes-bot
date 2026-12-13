@@ -1,0 +1,73 @@
+{
+ "id": "20261213-063-chintu-and-mithu-s-cleanup-r",
+ "topic": "Chintu and Mithu's Cleanup Race",
+ "format": "Habit/Action",
+ "title_hi": "चिंटू और मिट्ठू की सफाई रेस",
+ "title_en": "Chintu and Mithu's Cleanup Race",
+ "thumb_text_hi": "सफाई की रेस!",
+ "thumb_text_en": "CLEANUP RACE!",
+ "description": "Chintu the elephant and Mithu the parrot race to clean up their colorful toys. Join the fun and learn to keep things tidy with Rangeela Rhymes! #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "kids",
+  "toddlers",
+  "preschool",
+  "cleanup",
+  "funny",
+  "animated",
+  "rhymes",
+  "chintu",
+  "mithu",
+  "rangeelarhymes"
+ ],
+ "learning": "Developing the habit of tidying up toys through a fun, competitive, and rhythmic activity.",
+ "scenes": [
+  {
+   "text": "Look! Chintu aur Mithu mein race lagi hai!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 portrait, cute 3D orange baby elephant Chintu and tiny green parrot Mithu looking excited, colorful toy room background, wide-angle lens, high quality CGI."
+  },
+  {
+   "text": "Fast, fast, pick them up!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 portrait, Chintu the elephant using his trunk to grab blue blocks, bright vibrant colors, soft lighting, 3D cartoon style."
+  },
+  {
+   "text": "Jaldi karo, toys box mein dalo!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 portrait, Mithu the parrot flying with a red toy car, dropping it into a big wooden box, expressive face, motion blur, 3D style."
+  },
+  {
+   "text": "Zoom zoom, racing along!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 portrait, Chintu running with a bucket full of toys, ears flapping, dynamic action shot, cheerful atmosphere, high quality render."
+  },
+  {
+   "text": "Tap tap, sab saaf hua!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 portrait, Mithu tapping a toy box closed with his wing, clean room, sparkles indicating cleanliness, vibrant color palette."
+  },
+  {
+   "text": "Ready, set, all done!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 portrait, Chintu and Mithu high-fiving in a perfectly tidy toy room, bright sunlight streaming through window, cute expressions."
+  },
+  {
+   "text": "Hahaha! Clean room, happy kids!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 portrait, Chintu and Mithu laughing joyfully, confetti falling, celebratory atmosphere, high detail 3D CGI."
+  },
+  {
+   "text": "Ruko! Kya tumne phir se toys bikhra diye?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 portrait, Chintu and Mithu looking directly into the camera with surprised expressions, messy toys suddenly appearing in background, close up."
+  }
+ ]
+}
