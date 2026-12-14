@@ -1,0 +1,73 @@
+{
+ "id": "20261214-064-five-little-trucks-with-chin",
+ "topic": "Five Little Trucks On The Road",
+ "format": "Counting/Vehicle",
+ "title_hi": "पांच छोटे ट्रक और चिंटू-मीटू",
+ "title_en": "Five Little Trucks with Chintu & Mithu",
+ "thumb_text_hi": "पांच ट्रक!",
+ "thumb_text_en": "FIVE TRUCKS!",
+ "description": "Join Chintu and Mithu as they count five colorful little trucks on the road! A fun and energetic counting adventure for your toddlers. #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "Rangeela Rhymes",
+  "Kids Rhymes",
+  "Counting Song",
+  "Truck Song",
+  "Toddler Learning",
+  "Preschool Education",
+  "Hindi Rhymes",
+  "3D Animation",
+  "Chintu and Mithu",
+  "Educational Shorts"
+ ],
+ "learning": "Counting numbers 1 to 5 and identifying truck colors.",
+ "scenes": [
+  {
+   "text": "Arrey! Dekho, road par kaun aa raha hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 CGI, Chintu the orange baby elephant and Mithu the green parrot standing excitedly by a colorful road, bright blue sky, high quality 3D render."
+  },
+  {
+   "text": "One red truck, zoom zoom zoom!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "A bright shiny red cartoon truck driving fast on a colorful road, motion blur, sunny day, 3D CGI."
+  },
+  {
+   "text": "Do blue truck, dhoom dhoom dhoom!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Two cute blue trucks racing together, Chintu elephant clapping in the background, vibrant colors."
+  },
+  {
+   "text": "Three yellow trucks, beep beep beep!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Three tiny yellow trucks in a line honking, Mithu the parrot flying above them with a happy expression."
+  },
+  {
+   "text": "Chaar green truck, deep deep deep!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Four green trucks crossing a small cute bridge, sparkling river below, bright 3D cartoon style."
+  },
+  {
+   "text": "Five purple trucks, hop hop hop!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Five purple trucks bouncing joyfully on the road, Chintu and Mithu laughing and counting with their fingers."
+  },
+  {
+   "text": "Wow! Sabne milkar dance kiya, haha!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu doing a joyful dance, colorful trucks parked behind them, confetti in the air."
+  },
+  {
+   "text": "Ruko! Kya tumne fir se gina?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu looking directly at the camera with a playful curious expression, zoom in on face, seamless loop setup."
+  }
+ ]
+}
