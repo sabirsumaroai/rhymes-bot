@@ -63,7 +63,8 @@
   "Jungle Train Animal Sounds!",
   "Where is the Sleepy Star?",
   "Chintu and Mithu's Cleanup Race",
-  "Five Little Trucks with Chintu & Mithu"
+  "Five Little Trucks with Chintu & Mithu",
+  "Chintu and the Flying Bedtime Boat"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -129,13 +130,10 @@
   "Jungle Train Animal Sounds",
   "The Sleepy Star’s Lullaby",
   "Chintu and Mithu's Cleanup Race",
-  "Five Little Trucks On The Road"
+  "Five Little Trucks On The Road",
+  "Chintu and the Flying Bedtime Boat"
  ],
  "ideas": [
-  {
-   "topic": "Chintu and the Flying Bedtime Boat",
-   "format": "Lullaby"
-  },
   {
    "topic": "The Hungry Robot Needs Shapes",
    "format": "Counting/Shapes"
@@ -162,8 +160,8 @@
   }
  ],
  "missed": 0,
- "runs": 63,
- "last_run": "2026-12-14T17:50:43+00:00",
+ "runs": 64,
+ "last_run": "2026-12-15T21:59:11+00:00",
  "voiced": [],
- "counter": 64
+ "counter": 65
 }
