@@ -64,7 +64,8 @@
   "Where is the Sleepy Star?",
   "Chintu and Mithu's Cleanup Race",
   "Five Little Trucks with Chintu & Mithu",
-  "Chintu and the Flying Bedtime Boat"
+  "Chintu and the Flying Bedtime Boat",
+  "The Hungry Robot and Magical Shapes"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -131,13 +132,10 @@
   "The Sleepy Star’s Lullaby",
   "Chintu and Mithu's Cleanup Race",
   "Five Little Trucks On The Road",
-  "Chintu and the Flying Bedtime Boat"
+  "Chintu and the Flying Bedtime Boat",
+  "The Hungry Robot Needs Shapes"
  ],
  "ideas": [
-  {
-   "topic": "The Hungry Robot Needs Shapes",
-   "format": "Counting/Shapes"
-  },
   {
    "topic": "Mithu's Rainbow Garden Party",
    "format": "Colors"
@@ -160,8 +158,8 @@
   }
  ],
  "missed": 0,
- "runs": 64,
- "last_run": "2026-12-15T21:59:11+00:00",
+ "runs": 65,
+ "last_run": "2026-12-16T13:40:02+00:00",
  "voiced": [],
- "counter": 65
+ "counter": 66
 }

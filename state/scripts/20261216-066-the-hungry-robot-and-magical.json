@@ -1,0 +1,73 @@
+{
+ "id": "20261216-066-the-hungry-robot-and-magical",
+ "topic": "The Hungry Robot Needs Shapes",
+ "format": "Counting/Shapes",
+ "title_hi": "भूखा रोबोट और जादुई आकृतियाँ",
+ "title_en": "The Hungry Robot and Magical Shapes",
+ "thumb_text_hi": "जादुई रोबोट!",
+ "thumb_text_en": "HUNGRY ROBOT!",
+ "description": "Chintu and Mithu feed a hungry robot with colorful shapes! A fun educational video for toddlers to learn counting and shapes. #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "KidsRhymes",
+  "RangeelaRhymes",
+  "ShapesForToddlers",
+  "LearningShapes",
+  "HungryRobot",
+  "CuteAnimation",
+  "PreschoolLearning",
+  "CountingForKids",
+  "ChintuAndMithu",
+  "3DAnimation"
+ ],
+ "learning": "Teaching toddlers to identify shapes (Circle, Square, Triangle) and counting 1-3.",
+ "scenes": [
+  {
+   "text": "Arrey! Dekho, ye hungry robot kya khayega?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, cute 3D cartoon, a large friendly shiny metallic robot with a wide open square-shaped mouth standing in a colorful playroom, Chintu the orange baby elephant and Mithu the green parrot looking at the robot with curiosity, bright lighting."
+  },
+  {
+   "text": "Look! One round circle, yummy yum!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D cartoon, Chintu the orange elephant holding a bright red circle shape, high energy, vibrant playroom background."
+  },
+  {
+   "text": "Nom nom nom! Circle andar gaya!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D cartoon, close up of the robot mouth swallowing the red circle, robot making a happy glowing face, sparkles around."
+  },
+  {
+   "text": "Two! Square ka turn, hop hop hop!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D cartoon, Mithu the green parrot with a red cap flying and carrying a blue square shape, colorful balloons in background."
+  },
+  {
+   "text": "Zhat-pat andar, robot khush hua!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D cartoon, the robot belly glows blue after eating the square, Chintu and Mithu dancing happily."
+  },
+  {
+   "text": "Three! Triangle magic, ta-da!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D cartoon, Chintu and Mithu pointing at a floating yellow triangle shape with confetti popping out."
+  },
+  {
+   "text": "Wow! Robot ne sab khaya, clap-clap-clap!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D cartoon, the robot now looks full and happy, Chintu and Mithu clapping, joyful atmosphere."
+  },
+  {
+   "text": "Ruko! Magic box me phir se kya hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D cartoon, Chintu and Mithu peeking into a mysterious glowing wooden box, soft focus, high curiosity."
+  }
+ ]
+}
