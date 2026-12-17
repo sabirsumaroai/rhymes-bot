@@ -65,7 +65,8 @@
   "Chintu and Mithu's Cleanup Race",
   "Five Little Trucks with Chintu & Mithu",
   "Chintu and the Flying Bedtime Boat",
-  "The Hungry Robot and Magical Shapes"
+  "The Hungry Robot and Magical Shapes",
+  "Mithu's Magic Rainbow Party"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -133,13 +134,10 @@
   "Chintu and Mithu's Cleanup Race",
   "Five Little Trucks On The Road",
   "Chintu and the Flying Bedtime Boat",
-  "The Hungry Robot Needs Shapes"
+  "The Hungry Robot Needs Shapes",
+  "Mithu's Rainbow Garden Party"
  ],
  "ideas": [
-  {
-   "topic": "Mithu's Rainbow Garden Party",
-   "format": "Colors"
-  },
   {
    "topic": "Animal Yoga Challenge",
    "format": "Action Song"
@@ -158,8 +156,8 @@
   }
  ],
  "missed": 0,
- "runs": 65,
- "last_run": "2026-12-16T13:40:02+00:00",
+ "runs": 66,
+ "last_run": "2026-12-17T08:43:57+00:00",
  "voiced": [],
- "counter": 66
+ "counter": 67
 }

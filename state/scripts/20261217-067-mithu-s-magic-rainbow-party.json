@@ -1,0 +1,73 @@
+{
+ "id": "20261217-067-mithu-s-magic-rainbow-party",
+ "topic": "Mithu's Rainbow Garden Party",
+ "format": "Colors",
+ "title_hi": "मिथु की जादुई रंगीन पार्टी",
+ "title_en": "Mithu's Magic Rainbow Party",
+ "thumb_text_hi": "जादुई डिब्बा!",
+ "thumb_text_en": "MAGIC BOX!",
+ "description": "Join Chintu and Mithu for a colorful surprise in the garden! Learn your colors in this fun animation for kids.",
+ "tags": [
+  "RangeelaRhymes",
+  "KidsShorts",
+  "ColorsForKids",
+  "ChintuAndMithu",
+  "CartoonForToddlers",
+  "RainbowColors",
+  "MagicBox",
+  "PreschoolLearning",
+  "FunAnimations",
+  "KidsParty"
+ ],
+ "learning": "Learning primary colors through a rhythmic, interactive magic box game.",
+ "scenes": [
+  {
+   "text": "अरे! Mithu ke magic box mein kya hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render of a cute tiny green parrot Mithu with a red cap pointing at a floating glowing yellow magic box in a vibrant garden, 9:16 portrait, vivid colors."
+  },
+  {
+   "text": "Tap, tap, tap! Let’s open it now!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Cute baby elephant Chintu with a blue scarf using his trunk to tap a glowing box, sparkles flying everywhere, sunny garden background, 9:16 portrait."
+  },
+  {
+   "text": "Wow! Red rose, lal phool khil gaya!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "A bright red magical rose popping out of the box, Mithu the parrot cheering and flapping wings, 9:16 portrait."
+  },
+  {
+   "text": "Boing, boing, hop! Blue sky, neela rang!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Chintu jumping joyfully as blue butterflies fly out of the box, vibrant grass, 9:16 portrait."
+  },
+  {
+   "text": "Dekho, yellow sun, peela rang aaya!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "A glowing yellow sun sticker floating out of the box, Mithu trying to catch it, cute surprised expression, 9:16 portrait."
+  },
+  {
+   "text": "One, two, three! Colors dance with me!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu dancing together in a circle, colorful sparkles forming a rainbow arc above them, 9:16 portrait."
+  },
+  {
+   "text": "Hahaha! What a fun rainbow party!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Chintu laughing with his trunk up and Mithu hugging him, confetti falling, 9:16 portrait."
+  },
+  {
+   "text": "Ruko! Magic box mein phir se dekho!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Mithu looking directly at the camera with a curious wink, magic box glowing bright on the side, 9:16 portrait."
+  }
+ ]
+}
