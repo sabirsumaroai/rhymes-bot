@@ -1,0 +1,73 @@
+{
+ "id": "20261218-068-chintu-and-mithu-s-animal-yo",
+ "topic": "Animal Yoga Challenge",
+ "format": "Action Song",
+ "title_hi": "चिंटू और मिठू का योगा चैलेंज",
+ "title_en": "Chintu and Mithu's Animal Yoga Challenge",
+ "thumb_text_hi": "योगा चैलेंज!",
+ "thumb_text_en": "YOGA FUN!",
+ "description": "Join Chintu elephant and Mithu parrot in this super fun and active animal yoga challenge for toddlers. Move and groove with your favorite Rangeela Rhymes characters! #Shorts #KidsRhymes #Cartoon #YogaForKids #ChintuMithu",
+ "tags": [
+  "Rangeela Rhymes",
+  "Kids Yoga",
+  "Toddler Activities",
+  "Animal Yoga",
+  "Chintu Elephant",
+  "Mithu Parrot",
+  "Learning Songs",
+  "Preschool Fun",
+  "Movement Song",
+  "Cute Animation"
+ ],
+ "learning": "Teaches kids basic animal movements and motor skills through yoga poses.",
+ "scenes": [
+  {
+   "text": "Arrey! Chintu aur Mithu ka Yoga Challenge shuru ho gaya!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 portrait, cute 3D CGI baby elephant Chintu with a blue scarf and green parrot Mithu with a red cap standing in a vibrant park, excited expressions."
+  },
+  {
+   "text": "Let’s stretch like a Cat! Meow, meow, stretch your back!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 portrait, Chintu the elephant doing a cat-stretch pose, orange skin glowing, high-quality 3D render, park background."
+  },
+  {
+   "text": "Ab karo Doggy pose! Bow wow, hilao apni poonch!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 portrait, Mithu the green parrot flapping wings while in a downward dog pose, sunny day, vibrant cartoon colors."
+  },
+  {
+   "text": "Boing boing hop like a Frog! Jump, jump, one, two, three!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 portrait, Chintu and Mithu jumping together in a garden, motion blur effects, joyful expressions."
+  },
+  {
+   "text": "Ab bano ek lamba Tree! Ek pair par khade ho jao!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 portrait, Chintu balancing on one leg like a tree pose, hands raised, blue sky, soft sunlight."
+  },
+  {
+   "text": "Spin and twirl, happy happy friends! Yoga is so much fun!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 portrait, Chintu and Mithu spinning in a circle, colorful flowers falling, high energy, cute CGI style."
+  },
+  {
+   "text": "Wow! Kya mazedaar Yoga tha! Haha, maza aa gaya!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 portrait, close up of Chintu and Mithu laughing together, big sparkly eyes, sparkling confetti background."
+  },
+  {
+   "text": "Ruko! Ek aur challenge karne ke liye, phir se dekho!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 portrait, Chintu looking directly into the camera with a playful wink, blue scarf flapping, infinite loop transition setup."
+  }
+ ]
+}

@@ -66,7 +66,8 @@
   "Five Little Trucks with Chintu & Mithu",
   "Chintu and the Flying Bedtime Boat",
   "The Hungry Robot and Magical Shapes",
-  "Mithu's Magic Rainbow Party"
+  "Mithu's Magic Rainbow Party",
+  "Chintu and Mithu's Animal Yoga Challenge"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -135,13 +136,10 @@
   "Five Little Trucks On The Road",
   "Chintu and the Flying Bedtime Boat",
   "The Hungry Robot Needs Shapes",
-  "Mithu's Rainbow Garden Party"
+  "Mithu's Rainbow Garden Party",
+  "Animal Yoga Challenge"
  ],
  "ideas": [
-  {
-   "topic": "Animal Yoga Challenge",
-   "format": "Action Song"
-  },
   {
    "topic": "The Lost Balloon Adventure",
    "format": "Storytelling"
@@ -156,8 +154,8 @@
   }
  ],
  "missed": 0,
- "runs": 66,
- "last_run": "2026-12-17T08:43:57+00:00",
+ "runs": 67,
+ "last_run": "2026-12-18T08:37:32+00:00",
  "voiced": [],
- "counter": 67
+ "counter": 68
 }
