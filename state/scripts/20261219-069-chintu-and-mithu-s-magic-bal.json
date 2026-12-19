@@ -1,0 +1,73 @@
+{
+ "id": "20261219-069-chintu-and-mithu-s-magic-bal",
+ "topic": "The Lost Balloon Adventure",
+ "format": "Storytelling",
+ "title_hi": "चिंटू और मिठू का जादुई गुब्बारा",
+ "title_en": "Chintu and Mithu's Magic Balloon Adventure",
+ "thumb_text_hi": "गुब्बारा कहाँ है?",
+ "thumb_text_en": "WHERE IS IT?",
+ "description": "Join Chintu the elephant and Mithu the parrot on a fun balloon quest. A cute and colorful animated adventure for toddlers! #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "KidsRhymes",
+  "RangeelaRhymes",
+  "ToddlerCartoon",
+  "AnimatedShorts",
+  "ChintuAndMithu",
+  "BalloonAdventure",
+  "HindiRhymes",
+  "PreschoolLearning",
+  "KidsVideo",
+  "CuteAnimation"
+ ],
+ "learning": "Object permanence and simple color recognition.",
+ "scenes": [
+  {
+   "text": "अरे! ये लाल गुब्बारा कहाँ गया?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D cute orange baby elephant Chintu looking surprised at an empty patch of grass, vertical 9:16, bright colors, high quality CGI."
+  },
+  {
+   "text": "Look! Is it behind the big tree?",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Mithu the green parrot with a red cap pointing towards a large cartoon tree, high energy, 3D CGI."
+  },
+  {
+   "text": "ढूँढो ढूँढो! Tap tap tap!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu the elephant using his trunk to tap on a colorful bush, excited expression, 3D render."
+  },
+  {
+   "text": "It's floating up! Boing boing hop!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "A bright red balloon bobbing in the air, Chintu jumping happily, vibrant sky background, 3D CGI."
+  },
+  {
+   "text": "पकड़ो! Catch it, Mithu!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Mithu the parrot flying with wings spread wide towards the red balloon, fun perspective, 3D CGI."
+  },
+  {
+   "text": "One.. Two.. Three.. Catch!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu both reaching for the balloon, laughing, joyful atmosphere, 3D render."
+  },
+  {
+   "text": "मिल गया! We found the balloon!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu hugging the red balloon while Mithu sits on his head, both laughing, celebration pose."
+  },
+  {
+   "text": "रुकिए! गुब्बारा फिर से उड़ गया!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "The balloon slipping away, Chintu and Mithu looking at the camera with wide eyes, curious loop ending."
+  }
+ ]
+}

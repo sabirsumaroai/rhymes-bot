@@ -67,7 +67,8 @@
   "Chintu and the Flying Bedtime Boat",
   "The Hungry Robot and Magical Shapes",
   "Mithu's Magic Rainbow Party",
-  "Chintu and Mithu's Animal Yoga Challenge"
+  "Chintu and Mithu's Animal Yoga Challenge",
+  "Chintu and Mithu's Magic Balloon Adventure"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -137,13 +138,10 @@
   "Chintu and the Flying Bedtime Boat",
   "The Hungry Robot Needs Shapes",
   "Mithu's Rainbow Garden Party",
-  "Animal Yoga Challenge"
+  "Animal Yoga Challenge",
+  "The Lost Balloon Adventure"
  ],
  "ideas": [
-  {
-   "topic": "The Lost Balloon Adventure",
-   "format": "Storytelling"
-  },
   {
    "topic": "Dino Friend at the Grocery Store",
    "format": "Habits/Social"
@@ -154,8 +152,8 @@
   }
  ],
  "missed": 0,
- "runs": 67,
- "last_run": "2026-12-18T08:37:32+00:00",
+ "runs": 68,
+ "last_run": "2026-12-19T08:19:04+00:00",
  "voiced": [],
- "counter": 68
+ "counter": 69
 }
