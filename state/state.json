@@ -68,7 +68,8 @@
   "The Hungry Robot and Magical Shapes",
   "Mithu's Magic Rainbow Party",
   "Chintu and Mithu's Animal Yoga Challenge",
-  "Chintu and Mithu's Magic Balloon Adventure"
+  "Chintu and Mithu's Magic Balloon Adventure",
+  "Dinosaur at the Grocery Store!"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -139,21 +140,18 @@
   "The Hungry Robot Needs Shapes",
   "Mithu's Rainbow Garden Party",
   "Animal Yoga Challenge",
-  "The Lost Balloon Adventure"
+  "The Lost Balloon Adventure",
+  "Dino Friend at the Grocery Store"
  ],
  "ideas": [
-  {
-   "topic": "Dino Friend at the Grocery Store",
-   "format": "Habits/Social"
-  },
   {
    "topic": "Catch the Bubbles Counting Game",
    "format": "Counting"
   }
  ],
  "missed": 0,
- "runs": 68,
- "last_run": "2026-12-19T08:19:04+00:00",
+ "runs": 69,
+ "last_run": "2026-12-20T08:34:18+00:00",
  "voiced": [],
- "counter": 69
+ "counter": 70
 }

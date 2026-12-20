@@ -1,0 +1,73 @@
+{
+ "id": "20261220-070-dinosaur-at-the-grocery-stor",
+ "topic": "Dino Friend at the Grocery Store",
+ "format": "Habits/Social",
+ "title_hi": "सब्जी मंडी में डायनासोर!",
+ "title_en": "Dinosaur at the Grocery Store!",
+ "thumb_text_hi": "सब्जी में डायनो!",
+ "thumb_text_en": "DINO SURPRISE!",
+ "description": "Join Chintu and Mithu as they spot a friendly dinosaur helping out at the grocery store. A fun way for kids to learn about helping others! #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "Rangeela Rhymes",
+  "Kids Animation",
+  "Hindi Rhymes",
+  "Dinosaur Cartoon",
+  "Educational Kids",
+  "Preschool Fun",
+  "Chintu and Mithu",
+  "Funny Dinosaur",
+  "Grocery Store Fun",
+  "Toddler Videos"
+ ],
+ "learning": "Social interaction and helping friends.",
+ "scenes": [
+  {
+   "text": "Arrey! Grocery store mein kaun aaya hai?!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Cute 3D CGI Chintu the orange baby elephant with blue scarf peeking behind a crate of apples in a bright colorful grocery store, wide eyes, vibrant 9:16 portrait style."
+  },
+  {
+   "text": "Look! It's a big, friendly Dino!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "A friendly small green dinosaur wearing a tiny apron standing in the grocery aisle, waving hand, 3D render, high quality, colorful background."
+  },
+  {
+   "text": "Dino helps with the vegetables, tap, tap, tap!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "The green dinosaur carefully placing colorful carrots into a basket, Chintu the elephant watching and smiling, bright grocery store lighting."
+  },
+  {
+   "text": "Mithu parrot kehta hai, wah wah!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Mithu the tiny green parrot with a red cap flapping wings excitedly above the dinosaur, grocery store shelves in background."
+  },
+  {
+   "text": "Boing, boing, hop with Dino!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Dinosaur and Chintu elephant jumping happily in the aisle, motion blur, joyous atmosphere, 3D cartoon style."
+  },
+  {
+   "text": "Sath mein shopping, ho gaya kamaal!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Dino, Chintu, and Mithu all holding a shopping basket together, big happy smiles, grocery store setting."
+  },
+  {
+   "text": "Dino is our best friend, hurray!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Group hug between Chintu the elephant and the dinosaur, confetti in the air, joyful faces, bright vibrant colors."
+  },
+  {
+   "text": "Ruko! Dino phir se kahan gaya?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Dinosaur hiding behind a giant stack of fruits, Chintu looking confused but happy, curiosity pose, 9:16 vertical frame."
+  }
+ ]
+}
