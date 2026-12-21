@@ -1,0 +1,73 @@
+{
+ "id": "20261221-071-rangeela-rhymes-pop-the-bubb",
+ "topic": "Catch the Bubbles Counting Game",
+ "format": "Counting",
+ "title_hi": "रंगीला राइम्स: रंग-बिरंगे बुलबुले",
+ "title_en": "Rangeela Rhymes: Pop the Bubbles Counting Game",
+ "thumb_text_hi": "कितने बुलबुले?",
+ "thumb_text_en": "How Many Bubbles?",
+ "description": "Join Chintu and Mithu in a fun bubble popping counting adventure for toddlers! Learn numbers 1 to 5 with high-energy animation. #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "KidsLearning",
+  "CountingForToddlers",
+  "RangeelaRhymes",
+  "PreschoolFun",
+  "NumberGames",
+  "EducationalShorts",
+  "ChintuAndMithu",
+  "BubblePop",
+  "HindiRhymes",
+  "ToddlerAnimation"
+ ],
+ "learning": "Counting numbers 1-5 through interactive visual play.",
+ "scenes": [
+  {
+   "text": "Arrey! Kitne saare bubbles ud rahe hain?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 CGI shot, Chintu the orange baby elephant with a blue scarf looking up at floating colorful bubbles in a bright sunny garden, sparkly eyes, high quality 3D render."
+  },
+  {
+   "text": "Chalo count karte hain! One big bubble, pop!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 CGI shot, Mithu the tiny green parrot with a red cap flying towards a large blue bubble, excited expression, soft lighting."
+  },
+  {
+   "text": "Do! Two bubbles, tap tap tap!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 CGI shot, Chintu using his trunk to gently tap two yellow bubbles, happy baby elephant, vibrant garden background."
+  },
+  {
+   "text": "Three! Teen bubbles, boing boing hop!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 CGI shot, Mithu bouncing off three purple bubbles in mid-air, motion blur, energetic and playful atmosphere."
+  },
+  {
+   "text": "Char! Four bubbles, fast fast fast!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 CGI shot, Chintu running joyfully as four red bubbles zig-zag across the frame, high energy, wide angle."
+  },
+  {
+   "text": "Five! Paanch bubbles, pop pop hooray!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 CGI shot, Chintu and Mithu together popping five green bubbles simultaneously, confetti-like glitter, pure joy."
+  },
+  {
+   "text": "Wow! Kitna maza aaya, sab milke celebrate karo!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 CGI shot, Chintu and Mithu doing a happy victory dance, arms around each other, vibrant rainbow background."
+  },
+  {
+   "text": "Ruko! Magic bubbles phir se aa rahe hain...",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 CGI shot, close-up on Chintu pointing his trunk towards the screen with a mysterious, playful look, shallow depth of field."
+  }
+ ]
+}

@@ -69,7 +69,8 @@
   "Mithu's Magic Rainbow Party",
   "Chintu and Mithu's Animal Yoga Challenge",
   "Chintu and Mithu's Magic Balloon Adventure",
-  "Dinosaur at the Grocery Store!"
+  "Dinosaur at the Grocery Store!",
+  "Rangeela Rhymes: Pop the Bubbles Counting Game"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -141,13 +142,10 @@
   "Mithu's Rainbow Garden Party",
   "Animal Yoga Challenge",
   "The Lost Balloon Adventure",
-  "Dino Friend at the Grocery Store"
+  "Dino Friend at the Grocery Store",
+  "Catch the Bubbles Counting Game"
  ],
  "ideas": [
-  {
-   "topic": "Catch the Bubbles Counting Game",
-   "format": "Counting"
-  },
   {
    "topic": "Chintu and Mithu's Healthy Fruit Salad Party",
    "format": "Food/Habit Song"
@@ -178,8 +176,8 @@
   }
  ],
  "missed": 0,
- "runs": 69,
- "last_run": "2026-12-20T08:34:18+00:00",
+ "runs": 70,
+ "last_run": "2026-12-21T09:23:41+00:00",
  "voiced": [],
- "counter": 70
+ "counter": 71
 }
