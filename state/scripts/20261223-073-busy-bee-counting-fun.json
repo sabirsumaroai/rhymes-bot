@@ -1,0 +1,73 @@
+{
+ "id": "20261223-073-busy-bee-counting-fun",
+ "topic": "The Busy Bee's Buzzing Counting Song",
+ "format": "Counting Rhyme",
+ "title_hi": "नन्हीं मधुमक्खी और गिनती का मज़ा",
+ "title_en": "Busy Bee Counting Fun",
+ "thumb_text_hi": "कितनी मक्खियाँ?",
+ "thumb_text_en": "HOW MANY BEES?",
+ "description": "Chintu the elephant and Mithu the parrot count buzzing bees in this fun nursery rhyme. Join the counting adventure with Rangeela Rhymes! #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "KidsSongs",
+  "NurseryRhymes",
+  "CountingForKids",
+  "RangeelaRhymes",
+  "ChintuAndMithu",
+  "BusyBee",
+  "LearningNumbers",
+  "ToddlerLearning",
+  "AnimatedShorts",
+  "PreschoolFun"
+ ],
+ "learning": "Counting numbers 1-5 through repetitive rhythmic interaction.",
+ "scenes": [
+  {
+   "text": "Arrey! Phoolon mein kaun chhupa hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D CGI close-up of a colorful garden, Chintu the orange baby elephant looking curiously at a giant bright yellow flower, soft bokeh background."
+  },
+  {
+   "text": "One little bee, Buzz buzz buzz!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "A cute cartoon bee flying out of a flower, Mithu the parrot in his red cap cheering, vibrant meadow setting, high resolution 3D."
+  },
+  {
+   "text": "Do choti makkhiyan, Nacho nacho!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Two cute bees flying in a circular motion, Chintu clapping his trunk in joy, sunny sky background, hyper-realistic cartoon texture."
+  },
+  {
+   "text": "Three yellow bees, Hop hop hop!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Three bees landing on a branch, Mithu the parrot hopping rhythmically, bright primary colors, 9:16 vertical composition."
+  },
+  {
+   "text": "Char pyari makkhiyan, Gol gol ghoomo!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Four bees spinning in a circle, Chintu spinning around with a happy smile, flowers blooming in the background."
+  },
+  {
+   "text": "Five buzzing bees, Wiggle and pop!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Five bees arranged in a star pattern, Chintu and Mithu dancing together, magical sparkles around the bees."
+  },
+  {
+   "text": "Wah! Kitna maza aaya, haha!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu laughing together with the five bees buzzing happily around them, bright happy garden scene, cinematic lighting."
+  },
+  {
+   "text": "Ruko! Phir se ginna hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Mithu the parrot pointing his wing at the camera, Chintu leaning into the frame with a wide curious smile, high-energy ending loop."
+  }
+ ]
+}
