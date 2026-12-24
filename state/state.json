@@ -72,7 +72,8 @@
   "Dinosaur at the Grocery Store!",
   "Rangeela Rhymes: Pop the Bubbles Counting Game",
   "Chintu and Mithu's Fruit Salad Party",
-  "Busy Bee Counting Fun"
+  "Busy Bee Counting Fun",
+  "Magic Colors of the Sky!"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -147,13 +148,10 @@
   "Dino Friend at the Grocery Store",
   "Catch the Bubbles Counting Game",
   "Chintu and Mithu's Healthy Fruit Salad Party",
-  "The Busy Bee's Buzzing Counting Song"
+  "The Busy Bee's Buzzing Counting Song",
+  "Colors of the Sky: Sunrise to Sunset"
  ],
  "ideas": [
-  {
-   "topic": "Colors of the Sky: Sunrise to Sunset",
-   "format": "Color Concept"
-  },
   {
    "topic": "Brush Your Teeth with a Monkey Groove",
    "format": "Action/Habit Song"
@@ -172,8 +170,8 @@
   }
  ],
  "missed": 0,
- "runs": 72,
- "last_run": "2026-12-23T08:59:44+00:00",
+ "runs": 73,
+ "last_run": "2026-12-24T09:08:37+00:00",
  "voiced": [],
- "counter": 73
+ "counter": 74
 }

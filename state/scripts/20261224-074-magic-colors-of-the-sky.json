@@ -1,0 +1,73 @@
+{
+ "id": "20261224-074-magic-colors-of-the-sky",
+ "topic": "Colors of the Sky: Sunrise to Sunset",
+ "format": "Color Concept",
+ "title_hi": "रंगीन आसमान का जादू!",
+ "title_en": "Magic Colors of the Sky!",
+ "thumb_text_hi": "आसमान का रंग!",
+ "thumb_text_en": "SKY COLORS!",
+ "description": "Chintu the elephant and Mithu the parrot explore the beautiful colors of the sky from sunrise to sunset. Join this fun, colorful learning adventure for kids! #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "RangeelaRhymes",
+  "KidsShorts",
+  "ColorsForKids",
+  "ChintuAndMithu",
+  "SunriseToSunset",
+  "PreschoolLearning",
+  "3DAnimation",
+  "ToddlerEducation",
+  "HindiRhymes",
+  "FunLearning"
+ ],
+ "learning": "Colors of the sky: Yellow sunrise, Blue noon, Orange-Red sunset.",
+ "scenes": [
+  {
+   "text": "Arrey! Aasman ka rang aaj kya hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Close-up portrait of Chintu the orange elephant looking curiously at the sky, bright sunny morning lighting, 3D render, vibrant colors, bokeh background."
+  },
+  {
+   "text": "Look! Yellow sun says hello to everyone!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu pointing at a smiling bright yellow sun, soft morning glow, 3D cartoon style, cheerful expressions."
+  },
+  {
+   "text": "Shining bright, blue sky is so wide!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Mithu the green parrot flying in a clear, bright blue sky, puffy white clouds, Chintu waving from below, high-energy, colorful."
+  },
+  {
+   "text": "Tap tap tap, clouds dance with joy!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Animated fluffy white clouds dancing in a blue sky, Chintu clapping hands, bright sunny day atmosphere, toddler-friendly 3D animation."
+  },
+  {
+   "text": "Ab dekho! Orange aur Red ka kamaal!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "The sky transitioning to a beautiful sunset with orange and red hues, Chintu and Mithu sitting together watching the horizon, magical lighting."
+  },
+  {
+   "text": "Boing boing hop, sunset colors pop!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Chintu hopping excitedly against a vibrant sunset sky background, silhouettes of trees, playful posture, high-quality 3D render."
+  },
+  {
+   "text": "Wow! Kitna sundar aur pyara nazara!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu hugging each other with happy, sparkling eyes, twilight sky with first stars appearing, warm and cozy aesthetic."
+  },
+  {
+   "text": "Ruko! Aasman ka rang phir se dekho!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu the orange elephant looking directly into the camera with a surprised expression, pointing up at the sky, loopable transition frame."
+  }
+ ]
+}
