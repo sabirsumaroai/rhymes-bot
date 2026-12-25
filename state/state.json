@@ -73,7 +73,8 @@
   "Rangeela Rhymes: Pop the Bubbles Counting Game",
   "Chintu and Mithu's Fruit Salad Party",
   "Busy Bee Counting Fun",
-  "Magic Colors of the Sky!"
+  "Magic Colors of the Sky!",
+  "Brush Your Teeth & Monkey Groove!"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -149,13 +150,10 @@
   "Catch the Bubbles Counting Game",
   "Chintu and Mithu's Healthy Fruit Salad Party",
   "The Busy Bee's Buzzing Counting Song",
-  "Colors of the Sky: Sunrise to Sunset"
+  "Colors of the Sky: Sunrise to Sunset",
+  "Brush Your Teeth with a Monkey Groove"
  ],
  "ideas": [
-  {
-   "topic": "Brush Your Teeth with a Monkey Groove",
-   "format": "Action/Habit Song"
-  },
   {
    "topic": "Mithu’s Deep Sea Bubble Adventure",
    "format": "Story/Underwater World"
@@ -170,8 +168,8 @@
   }
  ],
  "missed": 0,
- "runs": 73,
- "last_run": "2026-12-24T09:08:37+00:00",
+ "runs": 74,
+ "last_run": "2026-12-25T09:19:32+00:00",
  "voiced": [],
- "counter": 74
+ "counter": 75
 }

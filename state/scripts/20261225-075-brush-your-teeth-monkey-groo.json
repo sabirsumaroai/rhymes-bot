@@ -1,0 +1,73 @@
+{
+ "id": "20261225-075-brush-your-teeth-monkey-groo",
+ "topic": "Brush Your Teeth with a Monkey Groove",
+ "format": "Action/Habit Song",
+ "title_hi": "दांत चमकाओ, मंकी डांस करो!",
+ "title_en": "Brush Your Teeth & Monkey Groove!",
+ "thumb_text_hi": "दांत चमकाओ!",
+ "thumb_text_en": "Brush Teeth!",
+ "description": "Join Chintu and Mithu for a super fun teeth brushing groove! Perfect for toddlers to learn healthy habits with a smile. #Shorts #KidsRhymes #Cartoon #HealthyHabits",
+ "tags": [
+  "KidsSongs",
+  "ToddlerHabits",
+  "RangeelaRhymes",
+  "BrushYourTeeth",
+  "KidsAnimation",
+  "ChintuAndMithu",
+  "HealthyKids",
+  "PreschoolMusic",
+  "FunLearning",
+  "ShortsForKids"
+ ],
+ "learning": "Teaching toddlers the daily habit of brushing teeth through music and rhythm.",
+ "scenes": [
+  {
+   "text": "Arrey! Chintu ke toothbrush me ye kya hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D cartoon baby elephant Chintu holding a colorful toothbrush with a surprised expression, bright nursery background, high quality CGI."
+  },
+  {
+   "text": "Brush brush brush, up and down!",
+   "lang": "en",
+   "chorus": true,
+   "image_prompt": "Chintu the elephant brushing his teeth vigorously with a bubbly toothbrush, cheerful expression, vertical 9:16 portrait."
+  },
+  {
+   "text": "Mithu parrot, karo monkey groove!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Mithu the green parrot with a red cap dancing like a monkey, waving wings rhythmically, 3D render style."
+  },
+  {
+   "text": "Zig-zag, left and right, shine so bright!",
+   "lang": "en",
+   "chorus": true,
+   "image_prompt": "Close up of Chintu's teeth sparkling white with magic glitter effects, Mithu dancing in the background."
+  },
+  {
+   "text": "Tap tap tap, feet karo jump!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu jumping together in a vibrant bathroom, happy splashing water effects, cute 3D character design."
+  },
+  {
+   "text": "Swish swish water, spit it out!",
+   "lang": "en",
+   "chorus": true,
+   "image_prompt": "Chintu blowing a cute water bubble from his trunk, looking happy and clean, high resolution CGI."
+  },
+  {
+   "text": "Wow! Hamare teeth toh chamak rahe hain!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu looking into a mirror, both giving a huge, clean, sparkling toothy grin, celebratory confetti."
+  },
+  {
+   "text": "Ruko! Phir se brush karne ka time hai!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu looking directly into the camera invitingly, background slightly blurred, seamless loop setup."
+  }
+ ]
+}
