@@ -74,7 +74,8 @@
   "Chintu and Mithu's Fruit Salad Party",
   "Busy Bee Counting Fun",
   "Magic Colors of the Sky!",
-  "Brush Your Teeth & Monkey Groove!"
+  "Brush Your Teeth & Monkey Groove!",
+  "Mithu's Magic Deep Sea Bubble!"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -151,13 +152,10 @@
   "Chintu and Mithu's Healthy Fruit Salad Party",
   "The Busy Bee's Buzzing Counting Song",
   "Colors of the Sky: Sunrise to Sunset",
-  "Brush Your Teeth with a Monkey Groove"
+  "Brush Your Teeth with a Monkey Groove",
+  "Mithu’s Deep Sea Bubble Adventure"
  ],
  "ideas": [
-  {
-   "topic": "Mithu’s Deep Sea Bubble Adventure",
-   "format": "Story/Underwater World"
-  },
   {
    "topic": "The Quiet Little Firefly Lullaby",
    "format": "Lullaby"
@@ -168,8 +166,8 @@
   }
  ],
  "missed": 0,
- "runs": 74,
- "last_run": "2026-12-25T09:19:32+00:00",
+ "runs": 75,
+ "last_run": "2026-12-26T08:55:15+00:00",
  "voiced": [],
- "counter": 75
+ "counter": 76
 }

@@ -1,0 +1,73 @@
+{
+ "id": "20261226-076-mithu-s-magic-deep-sea-bubbl",
+ "topic": "Mithu’s Deep Sea Bubble Adventure",
+ "format": "Story/Underwater World",
+ "title_hi": "मिथु का जादुई समुद्री बुलबुला!",
+ "title_en": "Mithu's Magic Deep Sea Bubble!",
+ "thumb_text_hi": "समुद्र में क्या?",
+ "thumb_text_en": "WHAT'S UNDERWATER?",
+ "description": "Join Chintu and Mithu on a bubbly deep sea adventure for kids! Watch this cute 3D animation for toddlers. #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "KidsSongs",
+  "NurseryRhymes",
+  "HindiRhymes",
+  "ToddlerCartoon",
+  "ChintuAndMithu",
+  "UnderwaterAdventure",
+  "EducationalKids",
+  "3DAnimation",
+  "FunForKids",
+  "RangeelaRhymes"
+ ],
+ "learning": "Teaches marine animals and counting in a fun, immersive way.",
+ "scenes": [
+  {
+   "text": "Arrey! Ocean ke andar kya chamak raha hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, cute 3D Chintu the orange elephant wearing a scuba mask peering into a glowing blue bubble, deep sea background with corals."
+  },
+  {
+   "text": "Look! Mithu is making giant bubbles, Pop Pop Pop!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, Mithu the green parrot with a red cap flapping wings underwater, blowing shimmering colorful bubbles, bubbles everywhere."
+  },
+  {
+   "text": "Ek, do, teen! Chintu, jump inside the bubble!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, Chintu the elephant giggling, floating inside a massive transparent magic bubble underwater."
+  },
+  {
+   "text": "Swish swish, let's dance with the starfish!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, Chintu and Mithu dancing in the water surrounded by friendly, smiling pink and yellow starfish."
+  },
+  {
+   "text": "Dekho! Fishes kar rahi hain dance, splash splash splash!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, a school of colorful friendly fish circling around Chintu and Mithu, vibrant underwater garden setting."
+  },
+  {
+   "text": "One more bubble! Magic bubble, grow big!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, close up of Mithu's expressive face blowing a tiny bubble that starts expanding rapidly into a giant, sparkling sphere."
+  },
+  {
+   "text": "Haha! Ocean masti is so much fun!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, Chintu and Mithu hugging inside the giant bubble, laughing heartily with big sparkly eyes."
+  },
+  {
+   "text": "Ruko! Magic bubble ke andar phir se dekho!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, Chintu looking directly at the camera with a curious expression, bubble swirling into a vortex for a loop."
+  }
+ ]
+}
