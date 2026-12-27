@@ -1,0 +1,73 @@
+{
+ "id": "20261227-077-the-little-firefly-magic",
+ "topic": "The Quiet Little Firefly Lullaby",
+ "format": "Lullaby",
+ "title_hi": "नन्हा जुगनू और जादुई रोशनी",
+ "title_en": "The Little Firefly Magic",
+ "thumb_text_hi": "जुगनू कहाँ है?",
+ "thumb_text_en": "WHERE'S FIREFLY?",
+ "description": "Join Chintu elephant and Mithu parrot on a magical night adventure to find the glowing firefly. A sweet and rhythmic lullaby for your little ones to enjoy before bedtime! #Shorts #KidsRhymes #Cartoon #Lullaby #ToddlerSongs #RangeelaRhymes #MagicNight #CuteAnimals",
+ "tags": [
+  "KidsSongs",
+  "NurseryRhymes",
+  "HindiRhymes",
+  "ToddlerEducation",
+  "CuteAnimation",
+  "BedtimeLullaby",
+  "ChintuAndMithu",
+  "MagicStory",
+  "PreschoolLearning",
+  "RangeelaRhymes"
+ ],
+ "learning": "Encouraging curiosity and soft observation through rhythmic language.",
+ "scenes": [
+  {
+   "text": "Arrey! Mithu, yeh chamakti hui roshni kya hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D cute green parrot Mithu with a red cap looking surprised at a tiny golden glowing light in a dark blue magical forest, portrait 9:16."
+  },
+  {
+   "text": "Look! It is a tiny firefly, blink blink!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "A close up of a glowing yellow firefly landing on a soft green leaf, cinematic lighting, cute 3D render, portrait 9:16."
+  },
+  {
+   "text": "Chintu, dhoondho ise, chup-chup ke dekho!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Cute 3D orange elephant Chintu wearing a blue scarf, tiptoeing behind a large glowing mushroom in the forest, portrait 9:16."
+  },
+  {
+   "text": "Hop hop hop, let us catch the light!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Mithu the parrot hopping joyfully on a branch while the firefly flies in a spiral pattern around him, glowing sparkles, portrait 9:16."
+  },
+  {
+   "text": "Nanhe jugnu, aa jao humare paas!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu elephant extending his trunk gently towards the air where the glowing firefly is dancing, soft starry background, portrait 9:16."
+  },
+  {
+   "text": "Sleepy time, twinkle bright in the night!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "The firefly settling onto the tip of Chintu's trunk, both Chintu and Mithu look sleepy and happy, soft moon glow, portrait 9:16."
+  },
+  {
+   "text": "Wah! Kitna sundar hai ye pyaara sa dost!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu hugging each other happily while the firefly glows brightly between them, magical forest background, portrait 9:16."
+  },
+  {
+   "text": "Ruko! Magic light phir se chamak rahi hai...",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "A close up of the glowing firefly flying away into the dark, setting up for a seamless loop back to the start, portrait 9:16."
+  }
+ ]
+}

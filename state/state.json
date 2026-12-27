@@ -75,7 +75,8 @@
   "Busy Bee Counting Fun",
   "Magic Colors of the Sky!",
   "Brush Your Teeth & Monkey Groove!",
-  "Mithu's Magic Deep Sea Bubble!"
+  "Mithu's Magic Deep Sea Bubble!",
+  "The Little Firefly Magic"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -153,21 +154,18 @@
   "The Busy Bee's Buzzing Counting Song",
   "Colors of the Sky: Sunrise to Sunset",
   "Brush Your Teeth with a Monkey Groove",
-  "Mithu’s Deep Sea Bubble Adventure"
+  "Mithu’s Deep Sea Bubble Adventure",
+  "The Quiet Little Firefly Lullaby"
  ],
  "ideas": [
-  {
-   "topic": "The Quiet Little Firefly Lullaby",
-   "format": "Lullaby"
-  },
   {
    "topic": "Transportation Parade: Vehicles that Go Zoom",
    "format": "Action/Vehicles"
   }
  ],
  "missed": 0,
- "runs": 75,
- "last_run": "2026-12-26T08:55:15+00:00",
+ "runs": 76,
+ "last_run": "2026-12-27T09:10:59+00:00",
  "voiced": [],
- "counter": 76
+ "counter": 77
 }
