@@ -76,7 +76,8 @@
   "Magic Colors of the Sky!",
   "Brush Your Teeth & Monkey Groove!",
   "Mithu's Magic Deep Sea Bubble!",
-  "The Little Firefly Magic"
+  "The Little Firefly Magic",
+  "Chintu and Mithu's Magic Vehicle Parade"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -155,13 +156,10 @@
   "Colors of the Sky: Sunrise to Sunset",
   "Brush Your Teeth with a Monkey Groove",
   "Mithu’s Deep Sea Bubble Adventure",
-  "The Quiet Little Firefly Lullaby"
+  "The Quiet Little Firefly Lullaby",
+  "Transportation Parade: Vehicles that Go Zoom"
  ],
  "ideas": [
-  {
-   "topic": "Transportation Parade: Vehicles that Go Zoom",
-   "format": "Action/Vehicles"
-  },
   {
    "topic": "Transport Traffic Lights Song",
    "format": "Action Song"
@@ -192,8 +190,8 @@
   }
  ],
  "missed": 0,
- "runs": 76,
- "last_run": "2026-12-27T09:10:59+00:00",
+ "runs": 77,
+ "last_run": "2026-12-28T10:06:59+00:00",
  "voiced": [],
- "counter": 77
+ "counter": 78
 }

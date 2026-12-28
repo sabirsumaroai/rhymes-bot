@@ -1,0 +1,73 @@
+{
+ "id": "20261228-078-chintu-and-mithu-s-magic-veh",
+ "topic": "Transportation Parade: Vehicles that Go Zoom",
+ "format": "Action/Vehicles",
+ "title_hi": "चिंटू और मिठू की जादुई गाड़ियाँ",
+ "title_en": "Chintu and Mithu's Magic Vehicle Parade",
+ "thumb_text_hi": "ये क्या है?",
+ "thumb_text_en": "WHAT'S THIS?",
+ "description": "Join Chintu elephant and Mithu parrot for a fast and fun vehicle parade! Perfect educational entertainment for toddlers and preschoolers. #Shorts #KidsRhymes #Cartoon #RangeelaRhymes #Preschool #Vehicles #FunLearning #ToddlerVideo #Animation #KidsSongs",
+ "tags": [
+  "Shorts",
+  "KidsRhymes",
+  "Cartoon",
+  "RangeelaRhymes",
+  "Preschool",
+  "Vehicles",
+  "Toddlers",
+  "HindiKids",
+  "NurseryRhymes",
+  "Animation"
+ ],
+ "learning": "Teaching vehicle names, movement sounds, and excitement through high-energy visual engagement.",
+ "scenes": [
+  {
+   "text": "अरे! इस जादुई डिब्बे में क्या है?!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D cute Chintu the orange elephant and Mithu the green parrot looking at a glowing mysterious wooden box, high contrast, vibrant colors, studio lighting."
+  },
+  {
+   "text": "Look! Zoom, zoom, a fast red car!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, a cute shiny red toy car zooming out of a magical portal, motion blur, Chintu waving his hand, bright sunny background."
+  },
+  {
+   "text": "बीप बीप! देखो पीली बस आई!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, a friendly yellow school bus with a smiling face character on the front, Chintu and Mithu standing on the side, joyful expressions."
+  },
+  {
+   "text": "Chugga chugga! Big train is here!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, a colorful toy train puffing light smoke, high angle, Mithu the parrot flying above the train, 3D cartoon style."
+  },
+  {
+   "text": "टप टप! नीली साइकिल चली!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, Chintu the elephant riding a tiny blue bicycle, very expressive face, colorful playground background, hyper-detailed 3D render."
+  },
+  {
+   "text": "Ready? Fast, zoom, one, two, three!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, all vehicles lined up, Chintu and Mithu cheering excitedly, dynamic action pose, vibrant confetti in the air."
+  },
+  {
+   "text": "वाह! कितनी मज़ेदार सवारी है!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, Chintu and Mithu doing a happy dance, sparkles surrounding them, joyful atmosphere, close up on their happy faces."
+  },
+  {
+   "text": "Ruko! Magic box mein phir se dekho!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, Mithu the parrot pointing his wing towards the magic box again, the lid closing slightly, inviting a loop, soft lighting."
+  }
+ ]
+}
