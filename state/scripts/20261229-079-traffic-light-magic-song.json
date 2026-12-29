@@ -1,0 +1,73 @@
+{
+ "id": "20261229-079-traffic-light-magic-song",
+ "topic": "Transport Traffic Lights Song",
+ "format": "Action Song",
+ "title_hi": "ट्रैफिक लाइट का जादू",
+ "title_en": "Traffic Light Magic Song",
+ "thumb_text_hi": "रुको! चलो!",
+ "thumb_text_en": "Stop! Go!",
+ "description": "Chintu and Mithu teach traffic rules with a fun song! Learn colors and safety with Rangeela Rhymes. #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "Rangeela Rhymes",
+  "Kids Traffic Song",
+  "Chintu and Mithu",
+  "Preschool Learning",
+  "Traffic Light Fun",
+  "Nursery Rhymes",
+  "Animated Kids Song",
+  "Hindi Kids Rhymes",
+  "Safe Driving Kids",
+  "Toddler Education"
+ ],
+ "learning": "Teaching children traffic signal colors: Red (Stop) and Green (Go).",
+ "scenes": [
+  {
+   "text": "Arrey! Red light jal gayi, ab kya hoga?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render vertical 9:16, Chintu the orange baby elephant with a blue scarf looking surprised at a giant traffic light pole glowing bright red."
+  },
+  {
+   "text": "Red means stop! Ruko, ruko, ruke raho!",
+   "lang": "en",
+   "chorus": true,
+   "image_prompt": "3D render vertical 9:16, Chintu elephant standing perfectly still with hands on hips, looking cute and serious, bright red background."
+  },
+  {
+   "text": "Mithu parrot ud gaya, taali bajao!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render vertical 9:16, Mithu the green parrot with a red cap doing a happy dance in the air, flapping wings, motion blur effect."
+  },
+  {
+   "text": "Ab dekho, Green light, chalo chalo!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render vertical 9:16, Traffic light changes to glowing green, Chintu the elephant jumping with excitement and joy."
+  },
+  {
+   "text": "Green means Go! Bhago, bhago, tez chalo!",
+   "lang": "en",
+   "chorus": true,
+   "image_prompt": "3D render vertical 9:16, Chintu running happily across a clean street, Mithu the parrot flying overhead with a big smile."
+  },
+  {
+   "text": "One, Two, Three, sab saath mein naacho!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render vertical 9:16, Chintu and Mithu dancing together on a colorful crosswalk, sparkles around them, high energy."
+  },
+  {
+   "text": "Wah! Traffic rules seekh gaye, maza aa gaya!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render vertical 9:16, Close up shot of Chintu and Mithu high-fiving, big happy faces, bright sunny outdoor park background."
+  },
+  {
+   "text": "Ruko! Magic light phir se badal rahi hai...",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "3D render vertical 9:16, Chintu looking back at the traffic light which is flickering between red and green, mystery vibe."
+  }
+ ]
+}
