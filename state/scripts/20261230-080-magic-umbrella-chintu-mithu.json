@@ -1,0 +1,73 @@
+{
+ "id": "20261230-080-magic-umbrella-chintu-mithu",
+ "topic": "The Magic Weather Umbrella",
+ "format": "Story/Lullaby",
+ "title_hi": "जादुई छाता! चिनटू और मीठू",
+ "title_en": "Magic Umbrella! Chintu & Mithu",
+ "thumb_text_hi": "क्या छुपा है?",
+ "thumb_text_en": "WHAT'S HIDDEN?",
+ "description": "Chintu the elephant and Mithu the parrot find a magical weather umbrella! Join the fun and sing along with Rangeela Rhymes. #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "Rangeela Rhymes",
+  "Kids Songs",
+  "Toddler Learning",
+  "Magic Umbrella",
+  "Chintu and Mithu",
+  "Preschool Fun",
+  "Hindi Rhymes",
+  "Animated Stories",
+  "Nursery Rhymes",
+  "Fun For Kids"
+ ],
+ "learning": "Teaching children about weather changes and cause-effect through simple interactive play.",
+ "scenes": [
+  {
+   "text": "Arrey! Chintu ke umbrella ke niche kya chhupa hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Close up of a cute round orange baby elephant Chintu holding a colorful polka dot umbrella, curious sparkly eyes, 3D CGI animation, bright park background, vertical 9:16."
+  },
+  {
+   "text": "Chintu, spin the magic umbrella, round and round!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Chintu the elephant spinning a bright colorful umbrella, motion blur, blue scarf flapping, high energy, 3D CGI, vibrant colors, vertical 9:16."
+  },
+  {
+   "text": "Wow! Dekho, chhota sa rainbow nikal aaya!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "A tiny rainbow popping out from the top of the umbrella, Chintu looking surprised, magical sparkles around, 3D CGI, vertical 9:16."
+  },
+  {
+   "text": "Mithu, jump! Hop, hop, hop on the clouds!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Mithu the green parrot with a red cap jumping on fluffy floating cartoon clouds, happy expression, 3D CGI, vertical 9:16."
+  },
+  {
+   "text": "Tap tap tap! Barish ki boondein, gir gayi!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Gentle blue rain drops falling, Chintu holding the umbrella over his head, Mithu giggling under the umbrella, 3D CGI, vertical 9:16."
+  },
+  {
+   "text": "Look! The sun is out, shine bright now!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "A bright friendly cartoon sun appearing in the sky, Chintu and Mithu cheering, umbrella glowing, 3D CGI, vertical 9:16."
+  },
+  {
+   "text": "Yay! Sab milkar dance karein, wah kya maza!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu dancing together joyfully in a sunny meadow, confetti and sparkles in the air, 3D CGI, vertical 9:16."
+  },
+  {
+   "text": "Ruko! Umbrella ke andar phir se kya hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu looking back into his closed umbrella with a playful wink, close up, high quality 3D render, vertical 9:16."
+  }
+ ]
+}
