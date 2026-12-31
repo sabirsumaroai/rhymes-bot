@@ -1,0 +1,73 @@
+{
+ "id": "20261231-081-cute-garden-insects-counting",
+ "topic": "Counting Garden Insects",
+ "format": "Counting Rhyme",
+ "title_hi": "नन्हे कीड़े और जादुई बगीचा",
+ "title_en": "Cute Garden Insects Counting",
+ "thumb_text_hi": "जादुई कीड़े!",
+ "thumb_text_en": "MAGIC BUGS!",
+ "description": "Join Chintu and Mithu on a fun counting adventure in the garden! Learn to count insects with this high-energy musical short for toddlers. #Shorts #KidsRhymes #Cartoon",
+ "tags": [
+  "Rangeela Rhymes",
+  "Toddler Learning",
+  "Counting Rhymes",
+  "Nursery Rhymes",
+  "Cute Animals",
+  "Preschool Education",
+  "Animated Shorts",
+  "Hindi Rhymes",
+  "Fun Counting",
+  "Chintu and Mithu"
+ ],
+ "learning": "Basic counting from 1 to 5 with garden insects.",
+ "scenes": [
+  {
+   "text": "Arrey! Garden mein chhupa hai kaun?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D CGI, Chintu the orange baby elephant and Mithu the green parrot peeking behind a vibrant sunflower in a sunny garden, looking surprised."
+  },
+  {
+   "text": "One tiny ladybug, tap tap tap!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D CGI, a cute red ladybug sitting on a green leaf, Chintu pointing at it with his trunk, bright cheerful lighting."
+  },
+  {
+   "text": "Do pyari titliyan, pakdo pakdo!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D CGI, two colorful butterflies fluttering in the air, Mithu the parrot flying excitedly trying to catch them."
+  },
+  {
+   "text": "Three buzzy bees, zzz-zzz-zoom!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D CGI, three happy yellow bees flying in a circular pattern around a blooming hibiscus flower."
+  },
+  {
+   "text": "Char nanhe beetles, jump jump jump!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D CGI, four shiny metallic beetles jumping on a smooth garden stone, Chintu laughing and clapping."
+  },
+  {
+   "text": "Five crawling ants, line line line!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D CGI, five tiny ants walking in a neat row across a grass path, top down angle, high detail."
+  },
+  {
+   "text": "Wow! Sab milke karte hain dance!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D CGI, Chintu and Mithu dancing in a circle with all the insects, vibrant garden background, confetti sparkles."
+  },
+  {
+   "text": "Ruko! Kya garden mein aur bhi hain?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16, 3D CGI, Chintu looking directly at the camera with a curious expression, magnifying glass in his trunk, blurred garden background."
+  }
+ ]
+}

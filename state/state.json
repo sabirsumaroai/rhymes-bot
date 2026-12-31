@@ -79,7 +79,8 @@
   "The Little Firefly Magic",
   "Chintu and Mithu's Magic Vehicle Parade",
   "Traffic Light Magic Song",
-  "Magic Umbrella! Chintu & Mithu"
+  "Magic Umbrella! Chintu & Mithu",
+  "Cute Garden Insects Counting"
  ],
  "used_topics": [
   "Pyaari titli aur phool",
@@ -161,13 +162,10 @@
   "The Quiet Little Firefly Lullaby",
   "Transportation Parade: Vehicles that Go Zoom",
   "Transport Traffic Lights Song",
-  "The Magic Weather Umbrella"
+  "The Magic Weather Umbrella",
+  "Counting Garden Insects"
  ],
  "ideas": [
-  {
-   "topic": "Counting Garden Insects",
-   "format": "Counting Rhyme"
-  },
   {
    "topic": "My Little Mirror Habit",
    "format": "Good Habit Song"
@@ -186,8 +184,8 @@
   }
  ],
  "missed": 0,
- "runs": 79,
- "last_run": "2026-12-30T09:48:21+00:00",
+ "runs": 80,
+ "last_run": "2026-12-31T09:51:35+00:00",
  "voiced": [],
- "counter": 80
+ "counter": 81
 }
