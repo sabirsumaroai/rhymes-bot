@@ -1,0 +1,73 @@
+{
+ "id": "20270101-082-mirror-mirror-habit-rangeela",
+ "topic": "My Little Mirror Habit",
+ "format": "Good Habit Song",
+ "title_hi": "शीशा देखो, चमक जाओ! - रंगीला राइम्स",
+ "title_en": "Mirror Mirror Habit! - Rangeela Rhymes",
+ "thumb_text_hi": "चमकता चेहरा!",
+ "thumb_text_en": "SHINY FACE!",
+ "description": "Chintu and Mithu learn a fun habit of keeping themselves clean and tidy using a mirror. Join the dance and learn the habit of hygiene with Rangeela Rhymes!",
+ "tags": [
+  "KidsSongs",
+  "GoodHabits",
+  "RangeelaRhymes",
+  "PreschoolLearning",
+  "KidsAnimations",
+  "MirrorHabit",
+  "CuteCharacters",
+  "HindiRhymes",
+  "ToddlerSongs",
+  "Shorts"
+ ],
+ "learning": "Teaching toddlers the importance of personal hygiene and grooming in a fun, musical way.",
+ "scenes": [
+  {
+   "text": "Arrey! Mirror mein kaun chamak raha hai?",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "3D cute orange baby elephant Chintu with blue scarf looking into a mirror and winking, high quality, vibrant studio lighting, portrait."
+  },
+  {
+   "text": "Chintu brush kare, teeth ho gaye shine!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu the baby elephant brushing his teeth happily in front of a mirror, bright colors, 3D style."
+  },
+  {
+   "text": "Brush brush tap, look so fine!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu the parrot dancing together in front of a bathroom mirror, cheerful atmosphere."
+  },
+  {
+   "text": "Mithu comb kare, feathers ho gaye set!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Mithu the green parrot with a red cap using a tiny comb on his feathers, mirror reflection visible."
+  },
+  {
+   "text": "Swipe swipe, look at the bet!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Mithu the parrot posing confidently in front of the mirror, mirror reflecting a very neat and clean parrot."
+  },
+  {
+   "text": "Wash your face, splash splash spray!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu splashing water at the mirror, water droplets glistening, joyful expressions."
+  },
+  {
+   "text": "Wah! Hum dikhte hain kitne pyaare!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu hugging each other in front of the mirror, sparkling background, big smiles."
+  },
+  {
+   "text": "Ruko! Mirror mein phir se dekho kaun aaya!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu looking closely into the camera mirror with curiosity, zoomed in, high energy, loop transition."
+  }
+ ]
+}
