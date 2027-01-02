@@ -1,0 +1,73 @@
+{
+ "id": "20270102-083-chintu-and-mithu-s-magic-far",
+ "topic": "Farm Animal Orchestra",
+ "format": "Animal Sounds",
+ "title_hi": "चिंटू और मिठू का जादुई फार्म बैंड",
+ "title_en": "Chintu and Mithu's Magic Farm Band",
+ "thumb_text_hi": "जादुई डिब्बा!",
+ "thumb_text_en": "MAGIC BOX!",
+ "description": "Watch Chintu the elephant and Mithu the parrot play with the farm animal orchestra. A fun musical learning adventure for toddlers!",
+ "tags": [
+  "KidsRhymes",
+  "Shorts",
+  "Cartoon",
+  "FarmAnimals",
+  "HindiRhymes",
+  "Toddlers",
+  "NurseryRhymes",
+  "CuteAnimation",
+  "AnimalSounds",
+  "RangeelaRhymes"
+ ],
+ "learning": "Teaching children animal sounds through an interactive musical orchestra.",
+ "scenes": [
+  {
+   "text": "Arrey! Magic box mein kya chhupa hai?",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Vertical 9:16 portrait, cute 3D CGI orange baby elephant Chintu with blue scarf looking shocked at a glowing wooden box in a farmyard."
+  },
+  {
+   "text": "Mithu, click it! Open it fast!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Tiny green parrot Mithu with a red cap flying towards a glowing magic box, wings flapping, high energy farm background."
+  },
+  {
+   "text": "Moo moo! Cow is dancing, nacho nacho!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "A cute cartoon cow wearing a bow tie dancing on its hind legs, bright farm scenery, 3D render style."
+  },
+  {
+   "text": "Baa baa! Sheep is singing, tap tap!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "A fluffy white sheep wearing musical headphones, tapping its hooves on a wooden drum, vibrant colors."
+  },
+  {
+   "text": "Quack quack! Duck plays the flute, pi pi!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "A cute yellow duckling holding a tiny flute, standing on a lily pad, colorful 3D pond background."
+  },
+  {
+   "text": "One, two, three, music is ready!",
+   "lang": "en",
+   "chorus": false,
+   "image_prompt": "Chintu the elephant playing a colorful toy piano, Mithu the parrot dancing on top of the piano, cheerful atmosphere."
+  },
+  {
+   "text": "Haha! Kya mazedaar music hai!",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Chintu and Mithu laughing together with farm animals cheering around them, glitter and confetti in the air."
+  },
+  {
+   "text": "Ruko! Magic box mein phir se dekho...",
+   "lang": "hi",
+   "chorus": false,
+   "image_prompt": "Close up of the magic box lid closing slightly, Chintu peeking into the camera with big sparkly eyes."
+  }
+ ]
+}
